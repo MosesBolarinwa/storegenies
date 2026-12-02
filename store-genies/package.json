@@ -1,0 +1,15 @@
+{
+  "name": "store-genies-exact-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-contained Store Genies static website cloned from the approved reference, with restored image assets.",
+  "scripts": {
+    "dev": "http-server . -a 0.0.0.0 -p 3000 -c-1",
+    "start": "http-server . -a 0.0.0.0 -p 3000 -c-1",
+    "build": "node scripts/verify-static.mjs",
+    "test": "node scripts/verify-static.mjs"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
