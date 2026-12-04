@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Community — Store Genies | Sellers Helping Sellers</title>
-<meta name="description" content="Join the Store Genies seller community and earn 15% referral rewards for every friend you bring.">
+<title>Community — Store Genies | Seller Forum</title>
+<meta name="description" content="Ask seller questions, comment on discussions, and share practical ideas in the Store Genies community forum. Posts are moderated before publication.">
 <style>
 :root{
  --bg:#f8f7fb;--paper:#fff;--ink:#17171b;--soft:#575760;--muted:#8d8d96;
@@ -57,6 +57,60 @@ footer{border-top:1px solid var(--line);padding:62px 0 28px;background:white}.fo
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 @media(max-width:700px){section{padding:68px 0}.announcement{font-size:.67rem;line-height:1.25;padding:7px 36px 7px 12px;min-height:38px}.announcement-close{right:7px}.logo-group{gap:24px}.platform-logo{gap:6px}.platform-logo span{font-size:.78rem}.platform-logo img{max-width:105px;max-height:28px}.platform-logo:after{margin-left:7px}.team-roster{grid-template-columns:1fr}.team-photo,.team-home-photo{height:290px}.store-shot-wrap{height:205px}.hero{padding-top:120px}.page-hero{padding-top:125px}.nav-links{display:none;position:absolute;top:110px;left:0;right:0;background:var(--bg);flex-direction:column;padding:22px;gap:16px;border-bottom:1px solid var(--line);align-items:flex-start}.nav-links.open{display:flex}.burger{display:block}.nav-cta .btn{display:none}.work-grid,.rev-grid,.process-grid,.value-grid,.rating-summary{grid-template-columns:1fr}.hero-visual{height:320px}.hero-tag{right:8px}.hero-float{left:10px}.hero-stats{flex-wrap:wrap;gap:15px}.hstat{padding:0 15px 0 0}.cta-panel{padding:48px 23px}.referral-card{padding:30px 24px}.dash-main{padding:25px 16px}.trust-row{gap:18px}.trust-row span:after{margin-left:16px}.exp-row{grid-template-columns:44px 1fr}.exp-row p{font-size:.82rem}.foot-grid{gap:25px}.foot-bottom{display:block}.foot-bottom span{display:block;margin:5px 0}}
 </style>
+<style>
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:1100;display:inline-flex;align-items:center;gap:9px;padding:13px 17px;border-radius:999px;background:#128C7E;color:#fff;font:750 .86rem/1 var(--sans);text-decoration:none;box-shadow:0 10px 28px rgba(9,53,48,.28);transition:transform .18s ease,background-color .18s ease,box-shadow .18s ease}
+.wa-float:hover{background:#075E54;color:#fff;transform:translateY(-2px);box-shadow:0 14px 32px rgba(9,53,48,.32)}
+.wa-float:focus-visible{outline:3px solid var(--lime,#d5ff00);outline-offset:3px}
+.wa-float svg{width:22px;height:22px;flex:0 0 22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:700px){.wa-float{right:14px;bottom:14px;padding:12px 15px;gap:7px;font-size:.78rem}}
+
+/* Moderated community board */
+.community-board-grid{display:grid;grid-template-columns:minmax(280px,.82fr) minmax(0,1.18fr);gap:26px;align-items:start}
+.community-compose{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px;box-shadow:0 14px 38px rgba(25,16,54,.06)}
+.community-panel-heading h3,.community-feed-heading h3{font-size:1.35rem;margin:4px 0 18px}
+.community-form{display:grid;gap:10px}
+.community-form label{font-weight:700;font-size:.82rem;color:var(--ink);margin-top:5px}
+.community-form input,.community-form textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px 13px;color:var(--ink);font:inherit;font-size:.9rem;background:#fff}
+.community-form textarea{resize:vertical;min-height:118px}
+.community-form input:focus,.community-form textarea:focus,.community-comment-form input:focus,.community-comment-form textarea:focus{outline:3px solid #7a61ff33;border-color:var(--violet)}
+.community-form .btn{justify-self:start;cursor:pointer;border:0;margin-top:6px}
+.community-privacy{font-size:.78rem;color:var(--soft);line-height:1.55;margin:14px 0 0}
+.community-private-note{color:var(--soft);font-weight:500}
+.community-honeypot{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.community-form-status{font-size:.82rem;color:var(--soft);margin:0;min-height:1.2em}
+.community-form-status.is-error,.community-comment-status.is-error{color:#a32626}
+.community-form-status.is-success,.community-comment-status.is-success{color:#257246}
+.community-feed-heading{display:flex;justify-content:space-between;align-items:center;margin:0 0 16px;gap:15px}
+.community-feed-heading h3{margin:4px 0 0}
+.community-refresh{background:transparent;border:1px solid var(--line);border-radius:999px;padding:9px 14px;color:var(--ink);cursor:pointer;font:inherit;font-size:.82rem;font-weight:700}
+.community-refresh:hover{border-color:var(--violet);background:#f8f6ff}
+.community-feed{display:grid;gap:16px}
+.community-empty{background:#fff;border:1px dashed var(--line);border-radius:18px;padding:30px;color:var(--soft);text-align:center;font-size:.92rem;line-height:1.55}
+.community-post{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 10px 28px rgba(25,16,54,.05)}
+.community-post-meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:var(--soft);font-size:.78rem;margin-bottom:10px}
+.community-post-meta .community-author{font-weight:800;color:var(--ink)}
+.community-post h4{font-size:1.15rem;line-height:1.35;margin:0 0 10px;color:var(--ink)}
+.community-post-body{white-space:pre-wrap;color:var(--soft);line-height:1.65;font-size:.91rem;margin:0}
+.community-actions{display:flex;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:14px;margin-top:16px}
+.community-action{background:#fff;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 12px;display:inline-flex;gap:7px;align-items:center;font:700 .8rem/1.2 var(--sans);cursor:pointer}
+.community-action:hover{border-color:var(--violet);background:#f8f6ff}
+.community-action:disabled{opacity:.7;cursor:default}
+.community-comment-panel{border-top:1px solid var(--line);margin-top:14px;padding-top:14px}
+.community-comment-list{display:grid;gap:10px;margin-bottom:14px}
+.community-comment{border-left:3px solid var(--line);padding:2px 0 2px 12px}
+.community-comment-meta{font-size:.76rem;color:var(--soft);margin-bottom:4px}
+.community-comment-meta strong{color:var(--ink)}
+.community-comment-body{white-space:pre-wrap;font-size:.86rem;line-height:1.55;color:var(--ink);margin:0}
+.community-comment-form{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.community-comment-form label{font-size:.78rem;font-weight:700;color:var(--ink);display:block;margin-bottom:5px}
+.community-comment-form .field-full{grid-column:1/-1}
+.community-comment-form input,.community-comment-form textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:10px;color:var(--ink);font:inherit;font-size:.84rem}
+.community-comment-form textarea{min-height:82px;resize:vertical}
+.community-comment-form .btn{justify-self:start;border:0;cursor:pointer}
+.community-comment-status{grid-column:1/-1;font-size:.8rem;color:var(--soft);margin:0;min-height:1.2em}
+@media(max-width:900px){.community-board-grid{grid-template-columns:1fr}}
+@media(max-width:700px){.community-compose,.community-post{padding:18px}.community-comment-form{grid-template-columns:1fr}.community-comment-form .field-full,.community-comment-status{grid-column:auto}}
+</style>
 </head>
 <body>
 <header id="header">
@@ -74,62 +128,78 @@ footer{border-top:1px solid var(--line);padding:62px 0 28px;background:white}.fo
       <a href="contact.html">Contact</a>
     </nav>
     <div class="nav-cta">
-      <a href="contact.html" class="btn btn-ink btn-sm">Book a Free Consultation</a>
+      <a href="contact.html#consultForm" class="btn btn-ink btn-sm">Book A Free Consultation</a>
       <button class="burger" id="burger" aria-label="Menu">☰</button>
     </div>
   </div>
 </header>
 <main>
-
 <section class="page-hero">
   <div class="container">
     <p class="crumb">Home · <b>Community</b></p>
     <span class="eyebrow">The Seller Community</span>
-    <h1>You won't build <em>alone.</em></h1>
-    <p class="lead">Selling online can feel lonely — long nights, slow months, no one who understands. Store Genies is a community of sellers walking the same road, sharing wins, strategies, and support.</p>
+    <h1>Seller connections <em>and updates.</em></h1>
+    <p class="lead">A shared space for Etsy, Shopify, and print-on-demand sellers to ask questions, discuss ideas, and learn from one another. New posts and comments are reviewed before they appear publicly.</p>
   </div>
 </section>
-
 <section style="padding-top:20px">
   <div class="container comm-grid">
     <div class="reveal">
-      <span class="eyebrow">What Members Get</span>
-      <h2 style="font-size:clamp(2rem,3.8vw,2.9rem);margin-bottom:18px">Sellers helping <em>sellers.</em></h2>
-      <ul class="check-list">
-        <li><span class="tick">✓</span><span><b>Monthly growth sessions</b> — what's working on Etsy, Shopify &amp; POD right now</span></li>
-        <li><span class="tick">✓</span><span><b>Seasonal playbooks</b> — Q4 prep, holiday campaigns, new-year growth plans</span></li>
-        <li><span class="tick">✓</span><span><b>Store teardowns</b> — real feedback on real stores from the community</span></li>
-        <li><span class="tick">✓</span><span><b>Early access</b> — new services and specialists before anyone else</span></li>
-      </ul>
-      <a href="contact.html" class="btn btn-ink">Join the Community</a>
+      <span class="eyebrow">How it works</span>
+      <h2 style="font-size:clamp(2rem,3.8vw,2.9rem);margin-bottom:18px">Ask, reply, <em>and react.</em></h2>
+      <p style="color:var(--soft);margin-bottom:22px">Submit a question with a public display name and private email. After approval, other visitors can comment and add a like or love reaction. Only approved content is shown.</p>
+      <a href="#community-board" class="btn btn-ink">Join the discussion</a>
     </div>
     <div class="referral-card reveal">
-      <span class="eyebrow">Referral Program</span>
-      <h3>Refer a seller. <em>Save up to 15%.</em></h3>
-      <p>Know a seller who's struggling to grow? Refer them to Store Genies and the proposed festive offer is 10% off, with an extra 5% referral saving (up to 15% total). Ask us to confirm eligibility and dates.</p>
-      <div class="ref-steps">
-        <div><i>i.</i><span>Share your unique referral link from your dashboard</span></div>
-        <div><i>ii.</i><span>Your friend books a free consultation</span></div>
-        <div><i>iii.</i><span>10% seasonal saving + up to 5% extra referral saving applied</span></div>
-        <div><i>iv.</i><span>Repeat as often as you like</span></div>
-      </div>
-      <a href="contact.html" class="btn btn-gold">Get My Referral Link</a>
+      <span class="eyebrow">Referral program</span>
+      <h3>Refer someone. <em>Get a discount on your next project.</em></h3>
+      <p>When you refer someone to Store Genies, we’ll email you to let you know that a discount is available for your next project with us. Referral discounts are handled directly by email, not through Fiverr order tracking.</p>
+      <a href="contact.html#consultForm" class="btn btn-gold">Ask about a referral</a>
     </div>
   </div>
 </section>
-
-<section style="background:var(--paper);border-top:1px solid var(--line)">
-  <div class="container"><div class="sec-head reveal"><span class="eyebrow">Member Stories</span><h2>Community is built <em>together.</em></h2><p>We’ll add member stories when we have real contributions and permission to share them.</p></div><div class="portfolio-disclosure"><strong>Community stories coming soon.</strong> No invented testimonials are shown. Share real seller wins with Store Genies and we can feature them—with consent.</div></div>
+<section id="community-board" style="background:var(--paper);border-top:1px solid var(--line)">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Community discussions</span>
+      <h2>Ask a question. <em>Share what you know.</em></h2>
+      <p>Post questions, reply to published discussions, and react to posts. New posts and comments are reviewed before they appear. Your email stays private.</p>
+    </div>
+    <div class="community-board-grid">
+      <aside class="community-compose reveal">
+        <div class="community-panel-heading"><span class="eyebrow">Start a conversation</span><h3>What would you like to ask?</h3></div>
+        <form id="communityPostForm" class="community-form" novalidate>
+          <label for="communityPostTitle">Post title</label>
+          <input id="communityPostTitle" name="title" type="text" maxlength="140" required placeholder="Summarize your question">
+          <label for="communityPostBody">Question or details</label>
+          <textarea id="communityPostBody" name="body" rows="5" maxlength="2500" required placeholder="Add context so other sellers can understand"></textarea>
+          <label for="communityPostName">Display name</label>
+          <input id="communityPostName" name="display_name" type="text" maxlength="40" required autocomplete="nickname" placeholder="How your name will appear">
+          <label for="communityPostEmail">Email <span class="community-private-note">(private)</span></label>
+          <input id="communityPostEmail" name="author_email" type="email" maxlength="254" required autocomplete="email" placeholder="For moderation only">
+          <div class="community-honeypot" aria-hidden="true"><label for="communityPostWebsite">Website</label><input id="communityPostWebsite" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+          <button class="btn btn-ink" type="submit">Submit question for review</button>
+          <p class="community-form-status" id="communityPostStatus" role="status" aria-live="polite"></p>
+        </form>
+        <p class="community-privacy">Only approved posts appear publicly. Please don’t include passwords, private account access, or sensitive customer information.</p>
+      </aside>
+      <div class="community-feed-column">
+        <div class="community-feed-heading"><div><span class="eyebrow">From real contributors</span><h3>Latest discussions</h3></div><button class="community-refresh" id="communityRefresh" type="button">Refresh</button></div>
+        <div class="community-feed" id="communityFeed" aria-live="polite"><div class="community-empty">Loading community discussions…</div></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:28px"><a href="reviews.html" class="text-link">Read verified client reviews →</a></div>
+  </div>
 </section>
 <section id="cta" style="padding-top:20px">
   <div class="container">
     <div class="cta-panel reveal">
-      <span class="eyebrow" style="color:var(--lime)">Your Wish Awaits</span>
-      <h2>End this year strong. <em>Start next year ready.</em></h2>
-      <p>Plan your next selling season with a coordinated agency team. Ask us about the proposed festive discount and referral saving; final offer terms will be confirmed before booking. Your first consultation is free.</p>
+      <span class="eyebrow" style="color:var(--lime)">Project enquiries</span>
+      <h2>Have a project in mind? <em>Let’s discuss the scope.</em></h2>
+      <p>Share your platform and the support you are looking for. We can discuss project fit, availability and next steps.</p>
       <div class="hero-ctas">
-        <a href="contact.html" class="btn btn-gold">Book My Free Consultation</a>
-        <a href="portfolio.html" class="btn btn-outline-light">Browse Store Inspiration</a>
+        <a href="contact.html#consultForm" class="btn btn-gold">Book A Free Consultation</a>
+        <a href="services.html" class="btn btn-outline-light">Explore Services</a>
       </div>
     </div>
   </div>
@@ -140,11 +210,11 @@ footer{border-top:1px solid var(--line);padding:62px 0 28px;background:white}.fo
     <div class="foot-grid">
       <div>
         <a class="wordmark" href="index.html">Store <i>Genies</i></a>
-        <p>An agency for Etsy, Shopify &amp; print-on-demand sellers. Order on Fiverr, track it here — your wishes, granted.</p><a class="foot-email" href="mailto:storegenies.official@gmail.com" aria-label="Email Store Genies">storegenies.official@gmail.com</a>
+        <p>E-commerce support for Etsy, Shopify and print-on-demand sellers.</p><a class="foot-email" href="mailto:storegenies.official@gmail.com" aria-label="Email Store Genies">storegenies.official@gmail.com</a>
       </div>
       <div><h4>Expertise</h4><a href="services.html">Etsy Store Setup</a><a href="services.html">Shopify Store Setup</a><a href="services.html">E-commerce SEO</a><a href="services.html">Print on Demand</a><a href="services.html">Ads &amp; Growth</a></div>
-      <div><h4>Agency</h4><a href="portfolio.html">Store Inspiration</a><a href="team.html">Our Team</a><a href="about.html">About Us</a><a href="reviews.html">Reviews</a><a href="community.html">Community</a><a href="index.html#tracking">Order Tracking</a></div>
-      <div><h4>Support</h4><a href="faq.html">FAQ</a><a href="contact.html">Book a Consultation</a><a href="community.html">Referral Program</a><a href="dashboard-client.html">Client Dashboard</a><a href="dashboard-admin.html">Admin Dashboard</a></div>
+      <div><h4>Agency</h4><a href="portfolio.html">Store Inspiration</a><a href="team.html">Our Team</a><a href="about.html">About Us</a><a href="reviews.html">Reviews</a><a href="community.html">Community</a></div>
+      <div><h4>Support</h4><a href="faq.html">FAQ</a><a href="contact.html">Email Store Genies</a><a href="community.html">Community updates</a></div>
     </div>
     <div class="foot-bottom">
       <span>© 2026 Store Genies. All rights reserved.</span>
@@ -191,12 +261,8 @@ document.querySelectorAll('.faq-item').forEach(item => {
     if (!open) { item.classList.add('open'); a.style.maxHeight = a.scrollHeight + 'px'; }
   });
 });
-const form = document.getElementById('consultForm');
-if (form) form.addEventListener('submit', e => {
-  e.preventDefault();
-  document.getElementById('formSuccess').style.display = 'block';
-  form.reset();
-});
 </script>
+<a class="wa-float" href="https://wa.me/19893716860?text=Hi%20Store%20Genies%2C%20I%27d%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener noreferrer" aria-label="Chat with Store Genies on WhatsApp" title="Chat with Store Genies on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21z"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg><span>WhatsApp</span></a>
+<script src="assets/js/community-forum.js" defer></script>
 </body>
 </html>

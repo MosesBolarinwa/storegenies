@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact — Store Genies | Book a Free Consultation</title>
-<meta name="description" content="Book a free consultation with Store Genies. Tell us about your store and we'll reply within 24 hours.">
+<title>Contact Store Genies | Project Enquiries</title>
+<meta name="description" content="Email Store Genies about e-commerce support for your Etsy, Shopify or print-on-demand store.">
 <style>
 :root{
  --bg:#f8f7fb;--paper:#fff;--ink:#17171b;--soft:#575760;--muted:#8d8d96;
@@ -57,6 +57,13 @@ footer{border-top:1px solid var(--line);padding:62px 0 28px;background:white}.fo
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 @media(max-width:700px){section{padding:68px 0}.announcement{font-size:.67rem;line-height:1.25;padding:7px 36px 7px 12px;min-height:38px}.announcement-close{right:7px}.logo-group{gap:24px}.platform-logo{gap:6px}.platform-logo span{font-size:.78rem}.platform-logo img{max-width:105px;max-height:28px}.platform-logo:after{margin-left:7px}.team-roster{grid-template-columns:1fr}.team-photo,.team-home-photo{height:290px}.store-shot-wrap{height:205px}.hero{padding-top:120px}.page-hero{padding-top:125px}.nav-links{display:none;position:absolute;top:110px;left:0;right:0;background:var(--bg);flex-direction:column;padding:22px;gap:16px;border-bottom:1px solid var(--line);align-items:flex-start}.nav-links.open{display:flex}.burger{display:block}.nav-cta .btn{display:none}.work-grid,.rev-grid,.process-grid,.value-grid,.rating-summary{grid-template-columns:1fr}.hero-visual{height:320px}.hero-tag{right:8px}.hero-float{left:10px}.hero-stats{flex-wrap:wrap;gap:15px}.hstat{padding:0 15px 0 0}.cta-panel{padding:48px 23px}.referral-card{padding:30px 24px}.dash-main{padding:25px 16px}.trust-row{gap:18px}.trust-row span:after{margin-left:16px}.exp-row{grid-template-columns:44px 1fr}.exp-row p{font-size:.82rem}.foot-grid{gap:25px}.foot-bottom{display:block}.foot-bottom span{display:block;margin:5px 0}}
 </style>
+<style>
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:1100;display:inline-flex;align-items:center;gap:9px;padding:13px 17px;border-radius:999px;background:#128C7E;color:#fff;font:750 .86rem/1 var(--sans);text-decoration:none;box-shadow:0 10px 28px rgba(9,53,48,.28);transition:transform .18s ease,background-color .18s ease,box-shadow .18s ease}
+.wa-float:hover{background:#075E54;color:#fff;transform:translateY(-2px);box-shadow:0 14px 32px rgba(9,53,48,.32)}
+.wa-float:focus-visible{outline:3px solid var(--lime,#d5ff00);outline-offset:3px}
+.wa-float svg{width:22px;height:22px;flex:0 0 22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:700px){.wa-float{right:14px;bottom:14px;padding:12px 15px;gap:7px;font-size:.78rem}}
+</style>
 </head>
 <body>
 <header id="header">
@@ -74,58 +81,52 @@ footer{border-top:1px solid var(--line);padding:62px 0 28px;background:white}.fo
       <a href="contact.html" class="active">Contact</a>
     </nav>
     <div class="nav-cta">
-      <a href="contact.html" class="btn btn-ink btn-sm">Book a Free Consultation</a>
+      <a href="contact.html#consultForm" class="btn btn-ink btn-sm">Book A Free Consultation</a>
       <button class="burger" id="burger" aria-label="Menu">☰</button>
     </div>
   </div>
 </header>
 <main>
-
-<section class="page-hero">
-  <div class="container">
-    <p class="crumb">Home · <b>Contact</b></p>
-    <span class="eyebrow">Free Consultation</span>
-    <h1>Let's talk about <em>your store.</em></h1>
-    <p class="lead">Tell us where your store is and where you want it to be. We'll reply within 24 hours with honest next steps — no obligation, no pressure.</p>
-  </div>
-</section>
-
+<section class="page-hero"><div class="container"><p class="crumb">Home · <b>Contact</b></p><span class="eyebrow">Project enquiries</span><h1>Let's talk about <em>your store.</em></h1><p class="lead">Use the form below or email us directly. Tell us your selling platform and the kind of support you are looking for.</p></div></section>
 <section style="padding-top:20px">
   <div class="container">
-    <div class="contact-direct reveal"><span class="eyebrow">Prefer Email?</span><h2>We’re here to help.</h2><p>For project questions, partnerships or seller support, email us directly.</p><a href="mailto:storegenies.official@gmail.com">storegenies.official@gmail.com</a></div><div class="form-wrap reveal">
-      <form id="consultForm">
-        <div class="field"><label for="name">Your Name</label><input id="name" type="text" placeholder="e.g. Sarah Mitchell" required></div>
-        <div class="field"><label for="email">Email Address</label><input id="email" type="email" placeholder="you@yourstore.com" required></div>
+    <div class="contact-direct reveal">
+      <span class="eyebrow">Prefer Email?</span>
+      <h2>We’re here to help.</h2>
+      <p>For project questions, partnerships or seller support, email us directly.</p>
+      <a href="mailto:storegenies.official@gmail.com?subject=Store%20Genies%20project%20enquiry">storegenies.official@gmail.com</a>
+    </div>
+    <div class="form-wrap reveal">
+      <form id="consultForm" action="https://formsubmit.co/storegenies.official@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New consultation request — Store Genies website">
+        <input type="hidden" name="_template" value="table">
+        <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+        <div class="field"><label for="name">Your Name</label><input id="name" name="name" type="text" placeholder="e.g. Sarah Mitchell" autocomplete="name" maxlength="120" required></div>
+        <div class="field"><label for="email">Email Address</label><input id="email" name="email" type="email" placeholder="you@yourstore.com" autocomplete="email" maxlength="254" required></div>
         <div class="field"><label for="platform">Your Platform</label>
-          <select id="platform" required>
+          <select id="platform" name="platform" required>
             <option value="">Select one…</option>
-            <option>Etsy</option><option>Shopify</option><option>Print on Demand (Printify / Printful)</option><option>Multiple / Not sure yet</option>
+            <option value="Etsy">Etsy</option>
+            <option value="Shopify">Shopify</option>
+            <option value="Print on Demand">Print on Demand</option>
+            <option value="Multiple or not sure">Multiple / Not sure yet</option>
           </select>
         </div>
         <div class="field"><label for="goal">What do you want to achieve?</label>
-          <select id="goal" required>
+          <select id="goal" name="goal" required>
             <option value="">Select one…</option>
-            <option>Launch a new store</option><option>Fix / rebuild my existing store</option><option>Grow my sales</option><option>SEO &amp; more traffic</option><option>Start a POD store</option><option>Something else</option>
+            <option value="Launch a new store">Launch a new store</option>
+            <option value="Improve an existing store">Improve my existing store</option>
+            <option value="Product listings or SEO">Product listings or SEO</option>
+            <option value="Print on demand">Print on Demand</option>
+            <option value="Branding or design">Branding or design</option>
+            <option value="Something else">Something else</option>
           </select>
         </div>
-        <div class="field"><label for="msg">Tell us about your store</label><textarea id="msg" placeholder="Store name, what you sell, and your biggest challenge right now…"></textarea></div>
-        <button type="submit" class="btn btn-ink">Book My Free Consultation</button>
-        <p class="form-note">Prototype form only — submissions are not connected or delivered yet. Set up a working contact channel before launch.</p>
-        <div class="form-success" id="formSuccess">This preview form is not connected yet. Your message has not been sent.</div>
+        <div class="field"><label for="message">Tell us about your store</label><textarea id="message" name="message" placeholder="Store name, what you sell, and the support you are looking for…" maxlength="4000" required></textarea></div>
+        <button type="submit" class="btn btn-ink">Book A Free Consultation</button>
+        <p class="form-note">Submitting this form sends your contact details and message through FormSubmit to Store Genies. Please do not include passwords or private account access.</p>
       </form>
-    </div>
-  </div>
-</section>
-<section id="cta" style="padding-top:20px">
-  <div class="container">
-    <div class="cta-panel reveal">
-      <span class="eyebrow" style="color:var(--lime)">Your Wish Awaits</span>
-      <h2>End this year strong. <em>Start next year ready.</em></h2>
-      <p>Plan your next selling season with a coordinated agency team. Ask us about the proposed festive discount and referral saving; final offer terms will be confirmed before booking. Your first consultation is free.</p>
-      <div class="hero-ctas">
-        <a href="contact.html" class="btn btn-gold">Book My Free Consultation</a>
-        <a href="portfolio.html" class="btn btn-outline-light">Browse Store Inspiration</a>
-      </div>
     </div>
   </div>
 </section>
@@ -135,11 +136,11 @@ footer{border-top:1px solid var(--line);padding:62px 0 28px;background:white}.fo
     <div class="foot-grid">
       <div>
         <a class="wordmark" href="index.html">Store <i>Genies</i></a>
-        <p>An agency for Etsy, Shopify &amp; print-on-demand sellers. Order on Fiverr, track it here — your wishes, granted.</p><a class="foot-email" href="mailto:storegenies.official@gmail.com" aria-label="Email Store Genies">storegenies.official@gmail.com</a>
+        <p>E-commerce support for Etsy, Shopify and print-on-demand sellers.</p><a class="foot-email" href="mailto:storegenies.official@gmail.com" aria-label="Email Store Genies">storegenies.official@gmail.com</a>
       </div>
       <div><h4>Expertise</h4><a href="services.html">Etsy Store Setup</a><a href="services.html">Shopify Store Setup</a><a href="services.html">E-commerce SEO</a><a href="services.html">Print on Demand</a><a href="services.html">Ads &amp; Growth</a></div>
-      <div><h4>Agency</h4><a href="portfolio.html">Store Inspiration</a><a href="team.html">Our Team</a><a href="about.html">About Us</a><a href="reviews.html">Reviews</a><a href="community.html">Community</a><a href="index.html#tracking">Order Tracking</a></div>
-      <div><h4>Support</h4><a href="faq.html">FAQ</a><a href="contact.html">Book a Consultation</a><a href="community.html">Referral Program</a><a href="dashboard-client.html">Client Dashboard</a><a href="dashboard-admin.html">Admin Dashboard</a></div>
+      <div><h4>Agency</h4><a href="portfolio.html">Store Inspiration</a><a href="team.html">Our Team</a><a href="about.html">About Us</a><a href="reviews.html">Reviews</a><a href="community.html">Community</a></div>
+      <div><h4>Support</h4><a href="faq.html">FAQ</a><a href="contact.html">Email Store Genies</a><a href="community.html">Community updates</a></div>
     </div>
     <div class="foot-bottom">
       <span>© 2026 Store Genies. All rights reserved.</span>
@@ -186,12 +187,7 @@ document.querySelectorAll('.faq-item').forEach(item => {
     if (!open) { item.classList.add('open'); a.style.maxHeight = a.scrollHeight + 'px'; }
   });
 });
-const form = document.getElementById('consultForm');
-if (form) form.addEventListener('submit', e => {
-  e.preventDefault();
-  document.getElementById('formSuccess').style.display = 'block';
-  form.reset();
-});
 </script>
+<a class="wa-float" href="https://wa.me/19893716860?text=Hi%20Store%20Genies%2C%20I%27d%20like%20to%20book%20a%20free%20consultation." target="_blank" rel="noopener noreferrer" aria-label="Chat with Store Genies on WhatsApp" title="Chat with Store Genies on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21z"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></svg><span>WhatsApp</span></a>
 </body>
 </html>
