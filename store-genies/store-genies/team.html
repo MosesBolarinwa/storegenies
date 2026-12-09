@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title data-cms-title-key="team.meta.title">Our Team — Store Genies | Agency Expertise</title>
+<meta content="Meet the Store Genies team of Etsy, Shopify, print-on-demand, design and growth specialists." data-cms-meta-key="team.meta.description" name="description"/>
+<style>
+:root{
+ --bg:#f8f7fb;--paper:#fff;--ink:#17171b;--soft:#575760;--muted:#8d8d96;
+ --violet:#6745e8;--violet-dark:#4828bc;--violet-pale:#eeebff;--lime:#d5ff00;
+ --green:#9cc172;--line:#e8e7ec;--deep:#3518d5;--radius:20px;
+ --sans:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;font-size:15px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(rgba(40,35,70,.11) .7px,transparent .7px);background-size:13px 13px;opacity:.25}
+::selection{background:var(--violet);color:white}a{color:inherit;text-decoration:none}.container{max-width:1180px;margin:0 auto;padding:0 28px}section{padding:96px 0}
+h1,h2,h3{font-weight:700;line-height:1.12;letter-spacing:-.045em}h1 em,h2 em,h3 em{font-style:normal;color:var(--violet)}
+/* Header */
+header{position:fixed;top:0;left:0;right:0;z-index:100;transition:.3s;background:rgba(248,247,251,.88);backdrop-filter:blur(14px)}header.scrolled{box-shadow:0 1px 0 var(--line)}
+.announcement{min-height:34px;padding:7px 46px;background:#4527c6;color:#fff;display:flex;justify-content:center;align-items:center;gap:8px;text-align:center;font-size:.75rem;font-weight:650;position:relative}.announcement strong{color:var(--lime)}.announcement a{text-decoration:underline;text-underline-offset:3px;font-weight:800}.announcement-close{position:absolute;right:16px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:#fff;font-size:1.15rem;cursor:pointer;padding:3px 8px}.nav{display:flex;align-items:center;justify-content:space-between;height:76px}.wordmark{position:relative;display:inline-block;font-size:1.35rem;font-weight:850;letter-spacing:-.07em;line-height:1.2}.wordmark i{font-style:normal;color:var(--violet)}.wordmark:before{content:"";position:absolute;top:-19px;left:-12px;width:40px;height:31px;background:url("assets/store-genies-santa-cap-web.png") center/contain no-repeat;transform:rotate(-7deg);transform-origin:50% 80%;z-index:2;pointer-events:none;filter:drop-shadow(0 2px 1px rgba(23,23,27,.12))}.wordmark:after{content:none}
+.nav-links{display:flex;gap:25px;align-items:center}.nav-links a{font-size:.83rem;color:var(--soft);font-weight:600;transition:.2s}.nav-links a:hover,.nav-links a.active{color:var(--violet)}.nav-links a.active{border-bottom:2px solid var(--violet);padding-bottom:6px}.nav-cta{display:flex;gap:12px;align-items:center}.burger{display:none;background:none;border:0;color:var(--ink);cursor:pointer;padding:8px;font-size:1.3rem}
+/* Buttons */
+.btn{display:inline-flex;align-items:center;gap:9px;padding:14px 24px;border-radius:999px;font-weight:750;font-size:.88rem;border:1px solid transparent;cursor:pointer;transition:.2s;white-space:nowrap;font-family:var(--sans)}.btn:after{content:"↗";font-size:1rem}.btn-ink{background:var(--lime);color:#121212}.btn-ink:hover,.btn-gold:hover{background:#c3eb00;transform:translateY(-2px)}.btn-line{background:transparent;color:var(--ink);border-color:#222}.btn-line:hover{background:var(--ink);color:white}.btn-gold{background:var(--lime);border-color:var(--lime);color:#141414}.btn-outline-light{background:transparent;border-color:rgba(255,255,255,.55);color:white}.btn-outline-light:hover{background:white;color:var(--violet)}.btn-sm{padding:10px 18px;font-size:.82rem}.text-link{font-weight:700;font-size:.9rem;border-bottom:1px solid var(--violet);padding-bottom:3px;transition:.2s}.text-link:hover{color:var(--violet)}
+/* Heads */
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.7rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--violet);margin-bottom:18px}.eyebrow:before{display:none}.sec-head{max-width:690px;margin:0 auto 54px;text-align:center}.sec-head h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:14px}.sec-head p{color:var(--soft);font-size:.98rem;max-width:610px;margin:auto}.page-hero{padding:150px 0 60px;text-align:center}.page-hero h1{font-size:clamp(2.5rem,5.4vw,4.1rem);margin:0 auto 18px;max-width:850px}.page-hero .lead{color:var(--soft);font-size:1.05rem;max-width:650px;margin:auto}.crumb{font-size:.78rem;color:var(--muted);margin-bottom:25px}.crumb b{color:var(--violet)}
+/* Hero */
+.hero{padding:142px 0 78px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:470px;height:470px;border-radius:50%;background:#efedff;right:-240px;top:90px;z-index:-1}.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.hero h1{font-size:clamp(2.8rem,5.3vw,4.5rem);margin-bottom:22px;max-width:620px}.hero .lead{color:var(--soft);font-size:1.02rem;max-width:530px;margin-bottom:28px}.hero-ctas{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-bottom:36px}.hero-stats{display:flex;gap:28px;border:0;padding:0}.hstat{padding:0 27px 0 0;margin:0;border-right:1px solid var(--line)}.hstat:last-child{border:0;padding:0}.hstat b{font-size:1.55rem;font-weight:800;display:block;line-height:1.25}.hstat b i{font-style:normal;color:var(--violet)}.hstat span{font-size:.74rem;color:var(--muted)}
+.hero-visual{height:440px;position:relative;border-radius:28px;background:#e6e4ea;overflow:visible}.hero-visual>img{width:100%;height:100%;object-fit:cover;object-position:center;border-radius:28px;filter:grayscale(1);display:block}.hero-visual:after{content:"";position:absolute;inset:0;border-radius:28px;background:linear-gradient(0deg,rgba(20,15,45,.16),transparent 58%);pointer-events:none}.hero-tag{position:absolute;right:-18px;top:36px;background:var(--violet);color:white;border-radius:999px;padding:12px 18px;font-size:.78rem;font-weight:750;transform:rotate(-5deg);z-index:2;box-shadow:0 10px 24px #6745e844}.hero-float{position:absolute;bottom:22px;left:-24px;background:white;border-radius:18px;padding:17px 20px;z-index:3;box-shadow:0 18px 38px #16102a22;max-width:235px}.hero-float b{display:block;font-size:.88rem}.hero-float small{color:var(--soft);font-size:.76rem}.hero-float i{font-style:normal;color:var(--violet);font-weight:800}
+/* order/trust */
+.order-card,.dash-card{background:white;border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 48px #19152a0d;padding:28px}.oc-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:18px}.oc-head b{font-size:1rem}.live{display:inline-flex;align-items:center;gap:7px;font-size:.67rem;font-weight:800;letter-spacing:.1em;color:#386322}.live:before{content:"";width:7px;height:7px;border-radius:50%;background:#85bc4f;animation:pulse 1.8s infinite}@keyframes pulse{50%{opacity:.3}}.oc-row{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}.oc-row:last-of-type{border-bottom:0}.oc-row b{font-size:.88rem;display:block}.oc-row small{color:var(--muted);font-size:.76rem}.oc-status{font-size:.66rem;font-weight:800;text-transform:uppercase;padding:5px 10px;border-radius:999px;white-space:nowrap}.st-progress{background:#efedff;color:var(--violet)}.st-done{background:#edf5e6;color:#3e6b22}.oc-progress{margin:16px 0 6px}.oc-progress .bar{height:5px;background:#ecebf0;border-radius:99px;overflow:hidden}.oc-progress .bar i{display:block;height:100%;background:var(--violet)}.oc-progress small{color:var(--muted);font-size:.76rem}.oc-note{margin-top:16px;padding-top:16px;border-top:1px solid var(--line);font-size:.8rem;color:var(--soft)}.oc-note b{color:var(--ink)}
+.trust{background:var(--violet);color:white;padding:15px 0;overflow:hidden;transform:rotate(-1deg) scale(1.02)}.trust p{display:none}.logo-marquee{overflow:hidden;width:100%;mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}.logo-track{display:flex;width:max-content;animation:logo-scroll 34s linear infinite}.logo-marquee:hover .logo-track{animation-play-state:paused}.logo-group{display:flex;align-items:center;gap:58px;padding:0 29px}.platform-logo{height:42px;display:inline-flex;align-items:center;gap:9px;color:white;white-space:nowrap;opacity:.94;transition:.2s}.platform-logo:hover{opacity:1;transform:translateY(-2px)}.platform-logo img{display:block;max-width:126px;max-height:30px;width:auto;object-fit:contain;filter:none}.platform-logo img.icon{width:31px;height:31px;max-width:31px;max-height:31px;padding:4px;background:#fff;border-radius:8px;box-shadow:0 3px 9px #3518d522}.platform-logo img.gelato-icon{filter:none;width:31px;height:31px;max-width:31px;max-height:31px;padding:4px;background:#fff;border-radius:8px;box-shadow:0 3px 9px #3518d522}.platform-logo span{font-size:.91rem;font-weight:800;letter-spacing:-.025em}.platform-logo:after{content:"✦";color:#d9d3ff;font-size:.72rem;margin-left:28px}@keyframes logo-scroll{to{transform:translateX(-50%)}}
+
+.store-card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 28px #17131c09;transition:.25s}.store-card:hover{transform:translateY(-5px);box-shadow:0 20px 42px #17131c14}.store-shot-wrap{height:220px;background:#f0eef4;overflow:hidden;position:relative}.store-shot{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}.store-platform{position:absolute;top:13px;left:13px;border-radius:999px;background:#fff;color:var(--ink);font-size:.65rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:7px 11px;box-shadow:0 3px 12px #0001}.store-body{padding:21px 22px 22px;display:flex;flex-direction:column;flex:1}.store-body h3{font-size:1.12rem;margin-bottom:7px}.store-body p{color:var(--soft);font-size:.84rem;flex:1}.store-proof{font-size:.72rem;color:var(--violet);font-weight:800;margin:11px 0}.store-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:14px;margin-top:14px}.store-actions a{font-size:.78rem;font-weight:750;color:var(--violet)}.store-source{color:var(--muted);font-size:.67rem}.portfolio-disclosure{padding:18px 20px;border:1px solid #d6d0ff;background:#f0edff;border-radius:14px;color:#494660;font-size:.82rem;margin:24px 0 34px}.portfolio-disclosure strong{color:var(--ink)}
+.team-home{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.team-home-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.team-home-photo{width:100%;height:350px;object-fit:cover;object-position:center;border-radius:22px;filter:grayscale(1)}.team-home h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:15px}.team-home p{color:var(--soft);font-size:.93rem;margin-bottom:20px}.team-photo{width:100%;height:390px;object-fit:cover;object-position:center;border-radius:24px;filter:grayscale(1);display:block}.team-top-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}.team-roster-heading{max-width:620px;margin:64px auto 34px;text-align:center}.team-roster-heading h2{font-size:clamp(2rem,3.8vw,2.9rem)}.team-roster{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:0}.team-member{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 8px 28px #17131c09;transition:transform .25s,box-shadow .25s}.team-member:hover{transform:translateY(-5px);box-shadow:0 20px 42px #17131c14}.team-member-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 28%;background:#eeebff}.team-member-info{padding:18px 16px 20px;text-align:center}.team-member-info h3{font-size:1rem;margin-bottom:5px;letter-spacing:-.025em}.team-member-info p{font-size:.77rem;line-height:1.45;color:var(--violet);font-weight:750}.profile-needed{display:inline-block;margin-top:12px;padding:5px 9px;border-radius:999px;background:#f0edff;color:#554c85;font-size:.68rem;font-weight:750}.team-disclosure{padding:16px 18px;background:#fff8e7;border:1px solid #f2d998;border-radius:14px;font-size:.8rem;color:#605430;margin-top:18px}
+
+/* lists/cards */
+.exp-list{border-top:1px solid var(--line)}.exp-row{display:grid;grid-template-columns:65px 1fr 1.4fr auto;gap:24px;align-items:center;padding:25px 10px;border-bottom:1px solid var(--line);transition:.2s}.exp-row:hover{background:#fff;border-radius:14px;padding-left:18px}.exp-num{color:var(--violet);font-size:.76rem;font-weight:800}.exp-row h3{font-size:1.15rem;letter-spacing:-.03em}.exp-row p{color:var(--soft);font-size:.86rem}.exp-arrow{width:34px;height:34px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--violet);font-size:1.1rem}.exp-row:hover .exp-arrow{background:var(--violet);color:white}.pod-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}.pod-card{background:white;border:1px solid var(--line);border-radius:20px;padding:32px;transition:.25s}.pod-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px #3518d51a}.pod-name{font-size:1.55rem;font-weight:800;margin-bottom:5px}.pod-tag{font-size:.67rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--violet);margin-bottom:14px}.pod-card p,.pod-card li{color:var(--soft);font-size:.88rem}.pod-card p{margin-bottom:16px}.pod-card ul{list-style:none}.pod-card li{padding:7px 0;border-top:1px solid var(--line)}.pod-card li:before{content:"✓ ";color:var(--violet);font-weight:900}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.work-card{background:white;border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s;display:flex;flex-direction:column}.work-card:hover{transform:translateY(-5px);box-shadow:0 20px 40px #17131c12}.work-top{height:155px;display:flex;align-items:flex-end;padding:20px;position:relative;filter:saturate(.65)}.work-top .mono{font-size:3rem;font-weight:800;color:#fff;line-height:1}.work-top .cat{position:absolute;top:15px;left:18px;font-size:.65rem;font-weight:800;text-transform:uppercase;color:white}.work-body{padding:23px;flex:1;display:flex;flex-direction:column}.work-body h3{font-size:1.15rem;margin-bottom:8px}.work-body p{color:var(--soft);font-size:.84rem;flex:1}.work-metric{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline}.work-metric b{font-size:1.35rem;color:var(--violet);font-weight:800}.work-metric span{font-size:.72rem;color:var(--muted);text-align:right;max-width:55%}
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.pstep{border:0;border-radius:18px;background:white;padding:24px;box-shadow:0 8px 25px #19152a08}.pstep .num{font-weight:800;font-size:1.6rem;color:var(--violet);display:block;margin-bottom:14px}.pstep h3{font-size:1.05rem;margin-bottom:8px;letter-spacing:-.025em}.pstep p{color:var(--soft);font-size:.84rem}
+.track-grid,.comm-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}.check-list{list-style:none;margin:22px 0 28px}.check-list li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);color:var(--soft);font-size:.88rem}.check-list li:last-child{border:0}.check-list .tick{color:var(--violet);font-weight:900}.check-list b{color:var(--ink)}.tl-step{display:flex;gap:14px;position:relative;padding-bottom:22px}.tl-step:before{content:"";position:absolute;left:11px;top:25px;bottom:1px;width:1px;background:var(--line)}.tl-step:last-child:before{display:none}.tl-dot{width:23px;height:23px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;font-size:.65rem;font-weight:800;background:#f5f4f8;border:1px solid var(--line);color:var(--muted);z-index:1}.tl-step.done .tl-dot{background:var(--violet);border-color:var(--violet);color:#fff}.tl-step.now .tl-dot{background:var(--lime);border-color:var(--lime);color:#111}.tl-step b{display:block;font-size:.87rem}.tl-step small{color:var(--muted);font-size:.77rem}.countdown{margin-top:18px;padding:15px 18px;background:var(--violet-pale);border-radius:14px;display:flex;justify-content:space-between}.countdown small{color:var(--soft);font-size:.75rem;display:block}.countdown b{font-size:1.05rem;color:var(--violet)}
+.referral-card{background:var(--violet);color:white;border-radius:22px;padding:38px;position:relative;overflow:hidden}.referral-card:after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:#ffffff12;top:-100px;right:-90px}.referral-card .eyebrow{color:#e2dcff}.referral-card h3{font-size:1.7rem;margin-bottom:12px;position:relative;z-index:1}.referral-card h3 em{color:var(--lime)}.referral-card p{color:#e4e0ff;font-size:.88rem;margin-bottom:20px;position:relative;z-index:1}.ref-steps{position:relative;z-index:1;margin-bottom:23px}.ref-steps div{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid #ffffff26;font-size:.85rem;color:white}.ref-steps i{font-style:normal;color:var(--lime);font-weight:800}.referral-card .btn{position:relative;z-index:1}
+/* Review cards */
+.reviews{background:#f0edff;color:var(--ink);position:relative;overflow:hidden}.reviews .sec-head h2{color:var(--ink)}.reviews .sec-head p{color:var(--soft)}.reviews .eyebrow{color:var(--violet)}.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.rev-card{background:white;border:1px solid var(--line);border-radius:20px;padding:26px;transition:.2s;display:flex;flex-direction:column}.reviews .rev-card:first-child{background:var(--violet);color:white}.reviews .rev-card:first-child .who small{color:#ded9ff}.rev-card:hover{transform:translateY(-4px)}.rev-card .stars{color:var(--lime);letter-spacing:3px;font-size:.82rem;margin-bottom:14px}.rev-card blockquote{font-size:.96rem;line-height:1.55;font-weight:550;margin-bottom:20px;flex:1}.rev-card .who b{display:block;font-size:.86rem}.rev-card .who small{color:var(--muted);font-size:.75rem}.rev-card .stars span{color:var(--muted);letter-spacing:0;margin-left:6px;font-size:.72rem}.reviews .rev-card:first-child .stars span{color:#ded9ff}.rev-meta{display:flex;align-items:center;gap:11px}.rev-avatar{width:40px;height:40px;flex:0 0 40px;border-radius:50%;background:var(--violet-pale);color:var(--violet);display:grid;place-items:center;font-size:.72rem;font-weight:850}.reviews .rev-card:first-child .rev-avatar{background:#ffffff22;color:var(--lime)}.rev-service{display:inline-block;align-self:flex-start;margin-top:15px;padding:5px 9px;border-radius:999px;background:#f0edff;color:#554c85;font-size:.66rem;font-weight:750}.reviews .rev-card:first-child .rev-service{background:#ffffff18;color:#e9e5ff}.rating-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:38px}.rs-card{background:white;border-radius:16px;padding:22px;text-align:center}.rs-card b{font-size:2rem;color:var(--violet);display:block;line-height:1.15}.rs-card span{font-size:.76rem;color:var(--muted)}
+.faq{max-width:790px;margin:auto}.faq-item{border-bottom:1px solid var(--line)}.faq-item:first-child{border-top:1px solid var(--line)}.faq-q{width:100%;background:none;border:0;color:var(--ink);text-align:left;padding:21px 5px;font-size:1rem;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;align-items:center;font-family:var(--sans)}.faq-q:hover{color:var(--violet)}.faq-q span{color:var(--violet);font-size:1.4rem;transition:.3s;font-weight:400}.faq-item.open .faq-q span{transform:rotate(45deg)}.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}.faq-a p{padding:0 5px 22px;color:var(--soft);font-size:.9rem;max-width:680px}
+.cta-panel{background:var(--violet);color:white;border-radius:24px;padding:70px 45px;text-align:center;position:relative;overflow:hidden}.cta-panel:before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:#ffffff12;top:-175px;left:-60px}.cta-panel h2{font-size:clamp(2rem,4.2vw,3.1rem);margin-bottom:16px;position:relative}.cta-panel h2 em{color:var(--lime)}.cta-panel p{color:#e2ddff;max-width:560px;margin:0 auto 30px;position:relative}.cta-panel .hero-ctas{justify-content:center;margin:0;position:relative}
+/* Forms */
+.form-wrap{max-width:650px;margin:auto}.field{margin-bottom:20px}.field label{display:block;font-size:.75rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-bottom:8px}.field input,.field select,.field textarea{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:white;font-family:var(--sans);font-size:.92rem;color:var(--ink)}.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--violet);box-shadow:0 0 0 3px #6745e81c}.field textarea{min-height:130px;resize:vertical}.form-note{font-size:.8rem;color:var(--muted);margin-top:12px}.form-success{display:none;padding:18px 22px;background:#edf5e6;border-radius:12px;color:#386322;font-weight:650;margin-top:18px}
+.value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.value-card{background:white;border:1px solid var(--line);border-radius:18px;padding:27px}.value-card .vnum{font-weight:800;color:var(--violet);font-size:1rem;display:block;margin-bottom:12px}.value-card h3{font-size:1.05rem;margin-bottom:9px}.value-card p{color:var(--soft);font-size:.85rem}
+/* Dashboard */
+.dash-wrap{display:grid;grid-template-columns:230px 1fr;min-height:100vh}.dash-side{background:#3518d5;color:white;padding:28px 19px;display:flex;flex-direction:column;gap:5px}.dash-side .wordmark{margin-bottom:28px;font-size:1.2rem}.dash-side .wordmark i{color:var(--lime)}.side-link{display:block;padding:11px 13px;border-radius:10px;font-size:.85rem;color:#dedaff}.side-link:hover,.side-link.active{color:#181818;background:var(--lime)}.side-foot{margin-top:auto;font-size:.74rem;color:#c9c2ff;padding-top:18px;border-top:1px solid #ffffff30}.dash-main{padding:38px 40px;background:var(--bg)}.dash-main h1{font-size:1.8rem;margin-bottom:6px}.dash-main .sub{color:var(--muted);font-size:.88rem;margin-bottom:28px}.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-bottom:26px}.stat-card{background:white;border:1px solid var(--line);border-radius:16px;padding:19px}.stat-card b{font-size:1.65rem;display:block;line-height:1.1}.stat-card span{font-size:.73rem;color:var(--muted)}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:23px;margin-bottom:20px;overflow:auto}.panel h3{font-size:1.03rem;margin-bottom:14px}table{width:100%;border-collapse:collapse;font-size:.83rem}th{text-align:left;font-size:.66rem;text-transform:uppercase;color:var(--muted);padding:9px 10px;border-bottom:1px solid var(--line)}td{padding:12px 10px;border-bottom:1px solid var(--line);color:var(--soft);white-space:nowrap}td b{color:var(--ink)}tr:last-child td{border:0}.mini-bar{height:5px;background:#ecebf0;border-radius:99px;overflow:hidden;width:85px;display:inline-block;vertical-align:middle;margin-right:8px}.mini-bar i{display:block;height:100%;background:var(--violet)}.ref-link-box{display:flex;gap:10px;flex-wrap:wrap}.ref-link-box input{flex:1;min-width:220px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);font-size:.85rem}.proto-note{font-size:.75rem;color:var(--muted);margin-top:8px}
+/* Footer */
+footer{border-top:1px solid var(--line);padding:62px 0 28px;background:white}.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:35px;margin-bottom:40px}.foot-grid h4{font-size:.7rem;text-transform:uppercase;margin-bottom:15px;color:var(--ink)}.foot-grid a{display:block;color:var(--soft);font-size:.83rem;padding:4px 0}.foot-grid a:hover{color:var(--violet)}.foot-grid p{color:var(--soft);font-size:.84rem;margin-top:13px;max-width:300px}.foot-grid a.foot-email{display:inline-block;color:var(--violet);font-weight:750;margin-top:9px;padding:4px 0;overflow-wrap:anywhere}.foot-bottom{border-top:1px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:var(--muted);font-size:.76rem}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:980px){.hero-grid,.track-grid,.comm-grid,.team-home-grid,.team-top-grid{grid-template-columns:1fr;gap:40px}.hero-visual{max-width:640px;width:100%;margin:auto}.work-grid,.rev-grid,.value-grid,.rating-summary{grid-template-columns:1fr 1fr}.team-roster{grid-template-columns:1fr 1fr}.process-grid{grid-template-columns:1fr 1fr}.pod-grid{grid-template-columns:1fr}.exp-row{grid-template-columns:54px 1fr;gap:16px}.exp-row p{grid-column:2}.exp-arrow{display:none}.foot-grid{grid-template-columns:1fr 1fr}.stat-row{grid-template-columns:1fr 1fr}.dash-wrap{grid-template-columns:1fr}.dash-side{flex-direction:row;flex-wrap:wrap;align-items:center}.dash-side .wordmark{margin:0 16px 0 0}.side-foot{display:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+@media(max-width:700px){section{padding:68px 0}.announcement{font-size:.67rem;line-height:1.25;padding:7px 36px 7px 12px;min-height:38px}.announcement-close{right:7px}.logo-group{gap:24px}.platform-logo{gap:6px}.platform-logo span{font-size:.78rem}.platform-logo img{max-width:105px;max-height:28px}.platform-logo:after{margin-left:7px}.team-roster{grid-template-columns:1fr}.team-photo,.team-home-photo{height:290px}.store-shot-wrap{height:205px}.hero{padding-top:120px}.page-hero{padding-top:125px}.nav-links{display:none;position:absolute;top:110px;left:0;right:0;background:var(--bg);flex-direction:column;padding:22px;gap:16px;border-bottom:1px solid var(--line);align-items:flex-start}.nav-links.open{display:flex}.burger{display:block}.nav-cta .btn{display:none}.work-grid,.rev-grid,.process-grid,.value-grid,.rating-summary{grid-template-columns:1fr}.hero-visual{height:320px}.hero-tag{right:8px}.hero-float{left:10px}.hero-stats{flex-wrap:wrap;gap:15px}.hstat{padding:0 15px 0 0}.cta-panel{padding:48px 23px}.referral-card{padding:30px 24px}.dash-main{padding:25px 16px}.trust-row{gap:18px}.trust-row span:after{margin-left:16px}.exp-row{grid-template-columns:44px 1fr}.exp-row p{font-size:.82rem}.foot-grid{gap:25px}.foot-bottom{display:block}.foot-bottom span{display:block;margin:5px 0}}
+
+/* Curved glassmorphism team carousel */
+.team-roster-heading{max-width:720px;margin:70px auto 34px}.team-roster-heading p{color:var(--soft);max-width:590px;margin:14px auto 0;font-size:.93rem}.team-heading-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:23px}.team-heading-actions .btn{padding:11px 19px;font-size:.79rem}
+.team-showcase{--card-w:190px;--card-h:248px;--curve-depth:72px;width:100vw;margin-left:calc(50% - 50vw);padding:4px 0 12px;overflow:hidden}
+.team-carousel{position:relative;height:calc(var(--card-h) + var(--curve-depth) + 40px);overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.team-track{display:flex;position:absolute;left:0;top:18px;width:max-content;will-change:transform;transform:translate3d(0,0,0)}
+.team-group{display:flex;gap:22px;padding-right:22px}
+.team-member{position:relative;flex:0 0 var(--card-w);width:var(--card-w);height:var(--card-h);border:0;border-radius:16px;overflow:hidden;background:#d8d4dd;box-shadow:0 12px 28px #17131c10;transition:box-shadow .35s,background .35s;will-change:transform}
+.team-member:hover{box-shadow:0 20px 40px #17131c20}
+.team-member.is-center{background:#ded5f5;box-shadow:0 0 0 1px #d8ccf5,0 18px 42px #6745e826}
+.team-member:before{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(15,10,28,.76));z-index:1;pointer-events:none}
+.team-member.is-center:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(145deg,#b9a2ff24,transparent 52%)}
+.team-member-photo{display:block;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center 20%;filter:grayscale(1) contrast(1.02);transition:filter .45s ease}
+.team-member:hover .team-member-photo,.team-member.is-center .team-member-photo{filter:grayscale(0) contrast(1.02)}
+.team-member-info{position:absolute;left:10px;right:10px;bottom:10px;z-index:2;padding:12px 13px;text-align:left;border:1px solid #ffffff54;border-radius:12px;background:linear-gradient(135deg,#ffffff40,#ffffff18);backdrop-filter:blur(17px) saturate(135%);box-shadow:0 8px 25px #0e0a1c1f;color:white}
+.team-member-info h3{font-size:.89rem;margin:0 0 4px;letter-spacing:-.025em;color:white;text-shadow:0 1px 8px #00000035}.team-member-info p{font-size:.65rem;line-height:1.4;color:#f0edf9;font-weight:650;text-shadow:0 1px 8px #00000035}
+.team-motion{display:flex;align-items:center;gap:7px;margin:2px auto 0;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:#ffffffa6;color:var(--soft);font:750 .7rem var(--sans);cursor:pointer;backdrop-filter:blur(10px);transition:.2s}.team-motion:hover{color:var(--violet);border-color:var(--violet)}
+.team-motion-wrap{text-align:center;padding-bottom:12px}
+@media(max-width:980px){.team-showcase{--card-w:164px;--card-h:214px;--curve-depth:60px}.team-group{gap:18px;padding-right:18px}.team-member-info h3{font-size:.82rem}.team-member-info p{font-size:.61rem}}
+@media(max-width:700px){.team-roster-heading{margin-top:52px}.team-showcase{--card-w:156px;--card-h:204px;--curve-depth:48px}.team-group{gap:14px;padding-right:14px}.team-track{top:14px}.team-carousel{height:calc(var(--card-h) + var(--curve-depth) + 32px);mask-image:linear-gradient(90deg,transparent,#000 3%,#000 97%,transparent)}.team-member{border-radius:14px}.team-member-info{left:8px;right:8px;bottom:8px;padding:10px}.team-member-info h3{font-size:.79rem}.team-member-info p{font-size:.58rem}.team-heading-actions .btn{padding:10px 15px}}
+@media(prefers-reduced-motion:reduce){.team-carousel{height:auto;overflow-x:auto;mask-image:none;padding:18px 0 24px}.team-track{position:static;transform:none!important}.team-member{transform:none!important}.team-group[aria-hidden="true"]{display:none}.team-motion{display:none}.hero-start,.hero-tag{animation:none}}
+</style>
+<style>
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:1100;display:inline-flex;align-items:center;gap:9px;padding:13px 17px;border-radius:999px;background:#128C7E;color:#fff;font:750 .86rem/1 var(--sans);text-decoration:none;box-shadow:0 10px 28px rgba(9,53,48,.28);transition:transform .18s ease,background-color .18s ease,box-shadow .18s ease}
+.wa-float:hover{background:#075E54;color:#fff;transform:translateY(-2px);box-shadow:0 14px 32px rgba(9,53,48,.32)}
+.wa-float:focus-visible{outline:3px solid var(--lime,#d5ff00);outline-offset:3px}
+.wa-float svg{width:22px;height:22px;flex:0 0 22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:700px){.wa-float{right:14px;bottom:14px;padding:12px 15px;gap:7px;font-size:.78rem}}
+</style>
+<link href="/favicon.ico" rel="icon" type="image/x-icon"/><link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/><link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/><link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/><meta content="#3518d5" name="theme-color"/></head>
+<body data-cms-page="team">
+<header id="header">
+<div class="announcement" role="status"><span><strong><span data-cms-text-key="team.text.0074">Proposed festive offer:</span></strong><span data-cms-text-key="team.text.0075"> 10% off · referral may add 5% (up to 15% total). Confirm dates &amp; eligibility.</span></span><a data-cms-href-key="team.href.0001" href="/contact"><span data-cms-text-key="team.text.0076">Ask us ↗</span></a><button aria-label="Dismiss announcement" class="announcement-close" id="announcementClose">×</button></div>
+<div class="container nav">
+<a class="wordmark" data-cms-href-key="team.href.0002" href="/"><span data-cms-text-key="team.text.0077">Store </span><i><span data-cms-text-key="team.text.0078">Genies</span></i></a>
+<nav class="nav-links" id="navLinks">
+<a data-cms-href-key="team.href.0003" href="/services"><span data-cms-text-key="team.text.0079">Services</span></a>
+<a data-cms-href-key="team.href.0004" href="/portfolio"><span data-cms-text-key="team.text.0080">Portfolio</span></a>
+<a class="active" data-cms-href-key="team.href.0005" href="/team"><span data-cms-text-key="team.text.0081">Team</span></a>
+<a data-cms-href-key="team.href.0006" href="/reviews"><span data-cms-text-key="team.text.0082">Reviews</span></a>
+<a data-cms-href-key="team.href.0007" href="/about"><span data-cms-text-key="team.text.0083">About</span></a>
+<a data-cms-href-key="team.href.0008" href="/community"><span data-cms-text-key="team.text.0084">Community</span></a>
+<a data-cms-href-key="team.href.0009" href="/faq"><span data-cms-text-key="team.text.0085">FAQ</span></a>
+<a data-cms-href-key="team.href.0010" href="/contact"><span data-cms-text-key="team.text.0086">Contact</span></a>
+</nav>
+<div class="nav-cta">
+<a class="btn btn-ink btn-sm" data-cms-href-key="team.href.0011" href="/contact#consultForm"><span data-cms-text-key="team.text.0087">Book A Free Consultation</span></a>
+<button aria-label="Menu" class="burger" id="burger">☰</button>
+</div>
+</div>
+</header>
+<main>
+<section class="page-hero"><div class="container"><p class="crumb"><span data-cms-text-key="team.text.0088">Home · </span><b><span data-cms-text-key="team.text.0089">Team</span></b></p><span class="eyebrow"><span data-cms-text-key="team.text.0090">The Store Genies Team</span></span><h1><span data-cms-text-key="team.text.0091">Different strengths. </span><em><span data-cms-text-key="team.text.0092">One agency.</span></em></h1><p class="lead"><span data-cms-text-key="team.text.0093">Meet the coordinated team bringing Etsy, Shopify, print-on-demand, design and growth expertise together for every seller.</span></p></div></section>
+<section style="padding-top:20px"><div class="container"><div class="team-top-grid"><div class="reveal"><span class="eyebrow"><span data-cms-text-key="team.text.0094">How We Work Together</span></span><h2 style="font-size:clamp(2rem,3.8vw,2.9rem);margin-bottom:18px"><span data-cms-text-key="team.text.0095">Expertise that comes </span><em><span data-cms-text-key="team.text.0096">together.</span></em></h2><p style="color:var(--soft);margin-bottom:18px"><span data-cms-text-key="team.text.0097">Store Genies brings agency leadership, marketplace strategy, Shopify design and POD operations into one coordinated service. You speak with the agency, and we assign the right delivery expertise internally.</span></p></div><img alt="Creative ecommerce team collaborating around a laptop" class="team-photo reveal" data-cms-alt-key="team.alt.0033" data-cms-src-key="team.src.0032" src="assets/team-hero.jpg"/></div><div class="team-roster-heading reveal"><span class="eyebrow"><span data-cms-text-key="team.text.0098">Meet The Team</span></span><h2><span data-cms-text-key="team.text.0099">Specialists for </span><em><span data-cms-text-key="team.text.0100">every store goal.</span></em></h2><p><span data-cms-text-key="team.text.0101">An entire team dedicated to supporting you and your business—one connected agency, with every specialist working together.</span></p><div class="team-heading-actions"><a class="btn btn-ink" data-cms-href-key="team.href.0012" href="/contact#consultForm"><span data-cms-text-key="team.text.0102">Book A Free Consultation</span></a><a class="btn btn-line" data-cms-href-key="team.href.0013" href="/services"><span data-cms-text-key="team.text.0103">Explore services</span></a></div></div><div class="team-showcase"><div aria-label="Store Genies team member carousel" aria-roledescription="carousel" class="team-carousel" id="teamCarousel" role="region"><div class="team-track"><div class="team-group"><article class="team-member"><img alt="Daniel Carter, Agency Lead &amp; Client Success" class="team-member-photo" data-cms-alt-key="team.alt.0035" data-cms-src-key="team.src.0034" src="assets/team/daniel-carter.webp"/><div class="team-member-info"><h3><span data-cms-text-key="team.text.0104">Daniel Carter</span></h3><p><span data-cms-text-key="team.text.0105">Agency Lead &amp; Client Success</span></p></div></article><article class="team-member"><img alt="Sophia Bennett, Etsy Marketplace Strategy" class="team-member-photo" data-cms-alt-key="team.alt.0037" data-cms-src-key="team.src.0036" src="assets/team/sophia-bennett.webp"/><div class="team-member-info"><h3><span data-cms-text-key="team.text.0106">Sophia Bennett</span></h3><p><span data-cms-text-key="team.text.0107">Etsy Marketplace Strategy</span></p></div></article><article class="team-member"><img alt="Finley Turner, Etsy Marketplace Specialist" class="team-member-photo" data-cms-alt-key="team.alt.0039" data-cms-src-key="team.src.0038" src="assets/team/finley-turner.webp"/><div class="team-member-info"><h3><span data-cms-text-key="team.text.0108">Finley Turner</span></h3><p><span data-cms-text-key="team.text.0109">Etsy Marketplace Specialist</span></p></div></article><article class="team-member"><img alt="Maya Chen, Shopify Design &amp; Store Builds" class="team-member-photo" data-cms-alt-key="team.alt.0041" data-cms-src-key="team.src.0040" src="assets/team/maya-chen.webp"/><div class="team-member-info"><h3><span data-cms-text-key="team.text.0110">Maya Chen</span></h3><p><span data-cms-text-key="team.text.0111">Shopify Design &amp; Store Builds</span></p></div></article><article class="team-member"><img alt="Moses Bolarinwa, Shopify Store Specialist" class="team-member-photo" data-cms-alt-key="team.alt.0043" data-cms-src-key="team.src.0042" src="assets/team/moses-bolarinwa.webp"/><div class="team-member-info"><h3><span data-cms-text-key="team.text.0112">Moses Bolarinwa</span></h3><p><span data-cms-text-key="team.text.0113">Shopify Store Specialist</span></p></div></article><article class="team-member"><img alt="Tobi Adeyemi, POD &amp; Growth Operations" class="team-member-photo" data-cms-alt-key="team.alt.0045" data-cms-src-key="team.src.0044" src="assets/team/tobi-adeyemi.webp"/><div class="team-member-info"><h3><span data-cms-text-key="team.text.0114">Tobi Adeyemi</span></h3><p><span data-cms-text-key="team.text.0115">POD &amp; Growth Operations</span></p></div></article><article class="team-member"><img alt="Elena Rodriguez, E-commerce SEO &amp; Growth" class="team-member-photo" data-cms-alt-key="team.alt.0047" data-cms-src-key="team.src.0046" src="assets/team/elena-rodriguez.webp"/><div class="team-member-info"><h3><span data-cms-text-key="team.text.0116">Elena Rodriguez</span></h3><p><span data-cms-text-key="team.text.0117">E-commerce SEO &amp; Growth</span></p></div></article><article class="team-member"><img alt="Noah Williams, Conversion &amp; Customer Experience" class="team-member-photo" data-cms-alt-key="team.alt.0049" data-cms-src-key="team.src.0048" src="assets/team/noah-williams.webp"/><div class="team-member-info"><h3><span data-cms-text-key="team.text.0118">Noah Williams</span></h3><p><span data-cms-text-key="team.text.0119">Conversion &amp; Customer Experience</span></p></div></article><article class="team-member"><img alt="Amara Osei, Branding &amp; Creative Direction" class="team-member-photo" data-cms-alt-key="team.alt.0051" data-cms-src-key="team.src.0050" src="assets/team/amara-osei.webp"/><div class="team-member-info"><h3><span data-cms-text-key="team.text.0120">Amara Osei</span></h3><p><span data-cms-text-key="team.text.0121">Branding &amp; Creative Direction</span></p></div></article><article class="team-member"><img alt="Ethan Park, Shopify Development &amp; Integrations" class="team-member-photo" data-cms-alt-key="team.alt.0053" data-cms-src-key="team.src.0052" src="assets/team/ethan-park.webp"/><div class="team-member-info"><h3><span data-cms-text-key="team.text.0122">Ethan Park</span></h3><p><span data-cms-text-key="team.text.0123">Shopify Development &amp; Integrations</span></p></div></article></div><div aria-hidden="true" class="team-group"><article class="team-member"><img alt="" class="team-member-photo" data-cms-alt-key="team.alt.0055" data-cms-src-key="team.src.0054" src="assets/team/daniel-carter.webp"/><div class="team-member-info"><h3>Daniel Carter</h3><p>Agency Lead &amp; Client Success</p></div></article><article class="team-member"><img alt="" class="team-member-photo" data-cms-alt-key="team.alt.0057" data-cms-src-key="team.src.0056" src="assets/team/sophia-bennett.webp"/><div class="team-member-info"><h3>Sophia Bennett</h3><p>Etsy Marketplace Strategy</p></div></article><article class="team-member"><img alt="" class="team-member-photo" data-cms-alt-key="team.alt.0059" data-cms-src-key="team.src.0058" src="assets/team/finley-turner.webp"/><div class="team-member-info"><h3>Finley Turner</h3><p>Etsy Marketplace Specialist</p></div></article><article class="team-member"><img alt="" class="team-member-photo" data-cms-alt-key="team.alt.0061" data-cms-src-key="team.src.0060" src="assets/team/maya-chen.webp"/><div class="team-member-info"><h3>Maya Chen</h3><p>Shopify Design &amp; Store Builds</p></div></article><article class="team-member"><img alt="" class="team-member-photo" data-cms-alt-key="team.alt.0063" data-cms-src-key="team.src.0062" src="assets/team/moses-bolarinwa.webp"/><div class="team-member-info"><h3>Moses Bolarinwa</h3><p>Shopify Store Specialist</p></div></article><article class="team-member"><img alt="" class="team-member-photo" data-cms-alt-key="team.alt.0065" data-cms-src-key="team.src.0064" src="assets/team/tobi-adeyemi.webp"/><div class="team-member-info"><h3>Tobi Adeyemi</h3><p>POD &amp; Growth Operations</p></div></article><article class="team-member"><img alt="" class="team-member-photo" data-cms-alt-key="team.alt.0067" data-cms-src-key="team.src.0066" src="assets/team/elena-rodriguez.webp"/><div class="team-member-info"><h3>Elena Rodriguez</h3><p>E-commerce SEO &amp; Growth</p></div></article><article class="team-member"><img alt="" class="team-member-photo" data-cms-alt-key="team.alt.0069" data-cms-src-key="team.src.0068" src="assets/team/noah-williams.webp"/><div class="team-member-info"><h3>Noah Williams</h3><p>Conversion &amp; Customer Experience</p></div></article><article class="team-member"><img alt="" class="team-member-photo" data-cms-alt-key="team.alt.0071" data-cms-src-key="team.src.0070" src="assets/team/amara-osei.webp"/><div class="team-member-info"><h3>Amara Osei</h3><p>Branding &amp; Creative Direction</p></div></article><article class="team-member"><img alt="" class="team-member-photo" data-cms-alt-key="team.alt.0073" data-cms-src-key="team.src.0072" src="assets/team/ethan-park.webp"/><div class="team-member-info"><h3>Ethan Park</h3><p>Shopify Development &amp; Integrations</p></div></article></div></div></div></div><div class="team-motion-wrap"><button aria-controls="teamCarousel" aria-pressed="false" class="team-motion" id="teamMotion" type="button"><span data-cms-text-key="team.text.0124">Ⅱ Pause animation</span></button></div></div></section>
+<section id="cta" style="padding-top:20px">
+<div class="container">
+<div class="cta-panel reveal">
+<span class="eyebrow" style="color:var(--lime)"><span data-cms-text-key="team.text.0125">Project enquiries</span></span>
+<h2><span data-cms-text-key="team.text.0126">Have a project in mind? </span><em><span data-cms-text-key="team.text.0127">Let’s discuss the scope.</span></em></h2>
+<p><span data-cms-text-key="team.text.0128">Share your platform and the support you are looking for. Email us to discuss project fit, availability and possible next steps.</span></p>
+<div class="hero-ctas">
+<a class="btn btn-gold" data-cms-href-key="team.href.0014" href="/contact#consultForm"><span data-cms-text-key="team.text.0129">Book A Free Consultation</span></a>
+<a class="btn btn-outline-light" data-cms-href-key="team.href.0015" href="/services"><span data-cms-text-key="team.text.0130">Explore Services</span></a>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="container">
+<div class="foot-grid">
+<div>
+<a class="wordmark" data-cms-href-key="team.href.0016" href="/"><span data-cms-text-key="team.text.0131">Store </span><i><span data-cms-text-key="team.text.0132">Genies</span></i></a>
+<p><span data-cms-text-key="team.text.0133">E-commerce support for Etsy, Shopify and print-on-demand sellers.</span></p><a aria-label="Email Store Genies" class="foot-email" data-cms-href-key="team.href.0017" href="mailto:storegenies.official@gmail.com"><span data-cms-text-key="team.text.0134">storegenies.official@gmail.com</span></a>
+</div>
+<div><h4><span data-cms-text-key="team.text.0135">Expertise</span></h4><a data-cms-href-key="team.href.0018" href="/services"><span data-cms-text-key="team.text.0136">Etsy Store Setup</span></a><a data-cms-href-key="team.href.0019" href="/services"><span data-cms-text-key="team.text.0137">Shopify Store Setup</span></a><a data-cms-href-key="team.href.0020" href="/services"><span data-cms-text-key="team.text.0138">E-commerce SEO</span></a><a data-cms-href-key="team.href.0021" href="/services"><span data-cms-text-key="team.text.0139">Print on Demand</span></a><a data-cms-href-key="team.href.0022" href="/services"><span data-cms-text-key="team.text.0140">Ads &amp; Growth</span></a></div>
+<div><h4><span data-cms-text-key="team.text.0141">Agency</span></h4><a data-cms-href-key="team.href.0023" href="/portfolio"><span data-cms-text-key="team.text.0142">Store Inspiration</span></a><a data-cms-href-key="team.href.0024" href="/team"><span data-cms-text-key="team.text.0143">Our Team</span></a><a data-cms-href-key="team.href.0025" href="/about"><span data-cms-text-key="team.text.0144">About Us</span></a><a data-cms-href-key="team.href.0026" href="/reviews"><span data-cms-text-key="team.text.0145">Reviews</span></a><a data-cms-href-key="team.href.0027" href="/community"><span data-cms-text-key="team.text.0146">Community</span></a></div>
+<div><h4><span data-cms-text-key="team.text.0147">Support</span></h4><a data-cms-href-key="team.href.0028" href="/faq"><span data-cms-text-key="team.text.0148">FAQ</span></a><a data-cms-href-key="team.href.0029" href="/contact"><span data-cms-text-key="team.text.0149">Email Store Genies</span></a><a data-cms-href-key="team.href.0030" href="/community"><span data-cms-text-key="team.text.0150">Community updates</span></a></div>
+</div>
+<div class="foot-bottom">
+<span><span data-cms-text-key="team.text.0151">© 2026 Store Genies. All rights reserved.</span></span>
+<span><span data-cms-text-key="team.text.0152">Made with care for Etsy, Shopify &amp; POD sellers everywhere.</span></span>
+</div>
+</div>
+</footer>
+<script>
+const header = document.getElementById('header');
+if (header) window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 30));
+const announcement = document.querySelector('.announcement');
+const announcementClose = document.getElementById('announcementClose');
+if (announcement && sessionStorage.getItem('sg-announcement-dismissed') === '1') announcement.remove();
+if (announcementClose) announcementClose.addEventListener('click', () => {
+  announcement.remove(); sessionStorage.setItem('sg-announcement-dismissed', '1');
+});
+const burger = document.getElementById('burger');
+const navLinks = document.getElementById('navLinks');
+if (burger) burger.addEventListener('click', () => navLinks.classList.toggle('open'));
+if (navLinks) navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+const revealObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); revealObs.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+const countObs = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    const el = entry.target, target = +el.dataset.count, dur = 1600, t0 = performance.now();
+    const tick = now => {
+      const p = Math.min((now - t0) / dur, 1);
+      el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3))).toLocaleString();
+      if (p < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+    countObs.unobserve(el);
+  });
+}, { threshold: 0.6 });
+document.querySelectorAll('[data-count]').forEach(el => countObs.observe(el));
+document.querySelectorAll('.faq-item').forEach(item => {
+  const q = item.querySelector('.faq-q'), a = item.querySelector('.faq-a');
+  q.addEventListener('click', () => {
+    const open = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(o => { o.classList.remove('open'); o.querySelector('.faq-a').style.maxHeight = '0'; });
+    if (!open) { item.classList.add('open'); a.style.maxHeight = a.scrollHeight + 'px'; }
+  });
+});
+
+const teamMotion = document.getElementById('teamMotion');
+const teamCarousel = document.getElementById('teamCarousel');
+if (teamMotion && teamCarousel) {
+  const track = teamCarousel.querySelector('.team-track');
+  const groups = [...teamCarousel.querySelectorAll('.team-group')];
+  const cards = [...teamCarousel.querySelectorAll('.team-member')];
+  const uniqueCount = groups[0].children.length;
+  const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let offset = 0, groupWidth = 0, cardWidth = 0, stride = 1, viewport = 0, depth = 0;
+  let positions = [], initialized = false, previousTime = 0, frameId = 0, previousCenter = null;
+  let manuallyPaused = false, hovered = false, focused = false;
+
+  const syncMotionState = () => {
+    const paused = manuallyPaused || hovered || focused;
+    teamCarousel.dataset.motion = motionQuery.matches ? 'reduced' : paused ? 'paused' : 'running';
+  };
+
+  const renderCurve = () => {
+    if (!groupWidth || motionQuery.matches) return;
+    track.style.transform = `translate3d(${-offset.toFixed(2)}px,0,0)`;
+    let nearest = null, nearestDistance = Infinity;
+    cards.forEach((card, index) => {
+      const distance = positions[index] - offset - viewport / 2;
+      const curvePosition = distance / stride;
+      const y = depth * (1 - Math.exp(-0.55 * curvePosition * curvePosition));
+      card.style.transform = `translate3d(0,${y.toFixed(2)}px,0)`;
+      const absoluteDistance = Math.abs(distance);
+      if (absoluteDistance < nearestDistance) { nearestDistance = absoluteDistance; nearest = card; }
+    });
+    if (nearest !== previousCenter) {
+      if (previousCenter) previousCenter.classList.remove('is-center');
+      if (nearest) nearest.classList.add('is-center');
+      previousCenter = nearest;
+    }
+  };
+
+  const measureCurve = () => {
+    if (motionQuery.matches || !cards.length) return;
+    const oldGroupWidth = groupWidth;
+    viewport = teamCarousel.clientWidth;
+    groupWidth = groups[0].getBoundingClientRect().width;
+    cardWidth = cards[0].getBoundingClientRect().width;
+    const gap = parseFloat(getComputedStyle(groups[0]).gap) || 0;
+    stride = cardWidth + gap;
+    depth = parseFloat(getComputedStyle(teamCarousel).getPropertyValue('--curve-depth')) || 0;
+    positions = cards.map((card, index) => (index >= uniqueCount ? groupWidth : 0) + (index % uniqueCount) * stride + cardWidth / 2);
+    if (!initialized) {
+      offset = groupWidth - viewport / 2 + cardWidth / 2;
+      initialized = true;
+    } else if (oldGroupWidth) {
+      offset = (offset / oldGroupWidth) * groupWidth;
+    }
+    offset = ((offset % groupWidth) + groupWidth) % groupWidth;
+    renderCurve();
+  };
+
+  const animateCurve = now => {
+    const delta = Math.min((now - previousTime) / 1000, 0.05);
+    previousTime = now;
+    if (!manuallyPaused && !hovered && !focused && !document.hidden && groupWidth) {
+      offset += (viewport < 700 ? 23 : 30) * delta;
+      if (offset >= groupWidth) offset %= groupWidth;
+      renderCurve();
+    }
+    frameId = requestAnimationFrame(animateCurve);
+  };
+
+  const startCurve = () => {
+    cancelAnimationFrame(frameId);
+    if (motionQuery.matches) {
+      track.style.removeProperty('transform');
+      cards.forEach(card => { card.style.removeProperty('transform'); card.classList.remove('is-center'); });
+      previousCenter = null;
+      syncMotionState();
+      return;
+    }
+    measureCurve();
+    syncMotionState();
+    previousTime = performance.now();
+    frameId = requestAnimationFrame(animateCurve);
+  };
+
+  teamMotion.addEventListener('click', () => {
+    manuallyPaused = !manuallyPaused;
+    teamCarousel.classList.toggle('paused', manuallyPaused);
+    teamMotion.setAttribute('aria-pressed', String(manuallyPaused));
+    teamMotion.textContent = manuallyPaused ? '▶ Resume animation' : 'Ⅱ Pause animation';
+    syncMotionState();
+    if (!manuallyPaused) teamMotion.blur();
+  });
+  teamCarousel.addEventListener('mouseenter', () => { hovered = true; syncMotionState(); });
+  teamCarousel.addEventListener('mouseleave', () => { hovered = false; syncMotionState(); });
+  teamCarousel.addEventListener('focusin', () => { focused = true; syncMotionState(); });
+  teamCarousel.addEventListener('focusout', () => { focused = false; syncMotionState(); });
+  document.addEventListener('visibilitychange', () => { previousTime = performance.now(); });
+  if (window.ResizeObserver) new ResizeObserver(measureCurve).observe(teamCarousel);
+  else window.addEventListener('resize', measureCurve);
+  if (motionQuery.addEventListener) motionQuery.addEventListener('change', startCurve);
+  startCurve();
+}
+</script>
+<a aria-label="Chat with Store Genies on WhatsApp" class="wa-float" data-cms-href-key="team.href.0031" href="https://wa.me/19893716860?text=Hi%20Store%20Genies%2C%20I%27d%20like%20to%20book%20a%20free%20consultation." rel="noopener noreferrer" target="_blank" title="Chat with Store Genies on WhatsApp"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21z"></path><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"></path></svg><span><span data-cms-text-key="team.text.0153">WhatsApp</span></span></a>
+<script defer="True" src="/assets/js/site-cms.js"></script></body>
+</html>
