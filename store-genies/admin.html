@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex,nofollow,noarchive" name="robots"/>
+<meta content="same-origin" name="referrer"/>
+<meta content="#3518d5" name="theme-color"/>
+
+
+
+
+<title>Admin · Store Genies</title>
+<style>
+.modal-backdrop{position:fixed;inset:0;z-index:25;background:#17122f88;display:grid;place-items:center;padding:18px;overflow:auto}.modal-box{width:min(100%,640px);max-height:min(92vh,900px);overflow:auto;box-shadow:0 24px 90px #130e2b4d}.modal-box .testimonial-form{padding-top:7px}
+:root{color-scheme:light;--purple:#6745e8;--purple-deep:#3518d5;--lime:#d5ff00;--ink:#17171b;--soft:#666673;--muted:#90909b;--line:#e8e7ef;--paper:#fff;--canvas:#f7f6fa;--green:#2f7a4d;--red:#a13636;--amber:#986500;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--ink);font-size:14px;line-height:1.55;-webkit-font-smoothing:antialiased}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.login-wrap{min-height:100vh;display:grid;place-items:center;padding:24px;background:radial-gradient(circle at 90% 10%,#ebe7ff 0,transparent 34%),radial-gradient(circle at 0 95%,#edffd0 0,transparent 26%),var(--canvas)}.login-card{width:min(100%,480px);background:var(--paper);border:1px solid var(--line);border-radius:24px;padding:34px;box-shadow:0 26px 80px #21164a14}.brand{display:flex;align-items:center;gap:11px;margin-bottom:28px;font-size:1.15rem;font-weight:850;letter-spacing:-.045em}.brand-mark{width:36px;height:36px;border-radius:12px;background:var(--purple-deep);display:grid;place-items:center;color:var(--lime);font-size:1rem}.brand em{font-style:normal;color:var(--purple)}.eyebrow{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--purple);font-weight:800}.login-card h1{margin:8px 0 10px;font-size:clamp(1.8rem,5vw,2.2rem);line-height:1.12;letter-spacing:-.055em}.login-intro{color:var(--soft);margin:0 0 24px}.field{margin:17px 0}.field label{display:block;font-weight:750;font-size:.77rem;margin-bottom:7px}.input,.select,.textarea{width:100%;padding:12px 14px;border:1px solid #dcdbe4;border-radius:11px;color:var(--ink);background:#fff;outline:none;transition:border-color .15s,box-shadow .15s}.input:focus,.select:focus,.textarea:focus{border-color:var(--purple);box-shadow:0 0 0 3px #6745e81a}.input[readonly]{background:#f6f5f9;color:#5a5865}.textarea{min-height:94px;resize:vertical}.btn{border:0;border-radius:11px;padding:11px 16px;font-weight:800;transition:transform .15s,box-shadow .15s,background .15s}.btn:hover{transform:translateY(-1px)}.btn-primary{background:var(--lime);color:#151515;box-shadow:0 7px 20px #a5c40025}.btn-primary:hover{background:#c5ec00}.btn-purple{background:var(--purple-deep);color:#fff}.btn-soft{background:#f2efff;color:var(--purple-deep)}.btn-danger{background:#fff1f1;color:#9c2b2b}.btn-small{padding:7px 10px;font-size:.75rem;border-radius:9px}.btn-full{width:100%}.btn:disabled{opacity:.55;cursor:wait;transform:none}.login-actions{display:grid;gap:10px;margin-top:18px}.login-error,.login-notice,.notice{padding:11px 13px;border-radius:11px;font-size:.82rem;margin:12px 0}.login-error{background:#fff0f0;color:#992c2c}.login-notice,.notice{background:#f1efff;color:#493c91}.notice-success{background:#ebf7ef;color:#286a43}.notice-warn{background:#fff7e5;color:#815e06}.login-small{margin-top:22px;padding-top:17px;border-top:1px solid var(--line);font-size:.77rem;color:var(--muted)}.login-small b{color:var(--ink)}.app-shell{min-height:100vh;display:grid;grid-template-columns:248px minmax(0,1fr)}.sidebar{position:sticky;top:0;height:100vh;background:var(--purple-deep);color:#fff;padding:24px 16px;display:flex;flex-direction:column}.sidebar .brand{color:white;margin:0 8px 30px}.sidebar .brand em{color:var(--lime)}.side-caption{padding:0 12px 7px;color:#c8c0ff;text-transform:uppercase;font-size:.62rem;letter-spacing:.13em;font-weight:850}.nav-list{display:grid;gap:5px}.nav-button{width:100%;display:flex;align-items:center;gap:11px;border:0;background:transparent;color:#e3deff;text-align:left;padding:11px 12px;border-radius:11px;font-weight:700;font-size:.84rem}.nav-button:hover{background:#ffffff16;color:#fff}.nav-button.active{background:var(--lime);color:#141414}.nav-icon{width:23px;height:23px;display:grid;place-items:center;font-size:1rem;flex:none}.sidebar-bottom{margin-top:auto;border-top:1px solid #ffffff2b;padding:14px 9px 0;color:#e0dcff;font-size:.76rem}.sidebar-bottom strong{display:block;color:white;overflow-wrap:anywhere;margin-bottom:9px}.side-signout{border:1px solid #ffffff55;background:transparent;color:white;border-radius:9px;padding:8px 11px;font-weight:750}.main-area{min-width:0}.topbar{height:80px;background:#ffffffd9;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,3vw,42px);gap:16px;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}.top-title{font-size:1.12rem;font-weight:850;letter-spacing:-.03em}.top-sub{font-size:.73rem;color:var(--muted);margin-top:1px}.top-actions{display:flex;align-items:center;gap:9px}.site-link{border:1px solid var(--line);background:white;border-radius:10px;text-decoration:none;padding:9px 12px;font-size:.78rem;font-weight:750}.site-link:hover{border-color:var(--purple);color:var(--purple)}.content{padding:clamp(18px,3vw,38px);max-width:1500px;margin:0 auto}.page-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:22px}.page-head h1{margin:0;font-size:clamp(1.55rem,3vw,2rem);letter-spacing:-.05em;line-height:1.15}.page-head p{margin:6px 0 0;color:var(--soft);font-size:.87rem}.grid-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:18px 0 24px}.stat{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px}.stat-label{display:flex;justify-content:space-between;gap:10px;color:var(--soft);font-size:.77rem;font-weight:700}.stat-value{font-size:1.8rem;line-height:1.1;font-weight:850;letter-spacing:-.05em;margin-top:10px}.stat-note{font-size:.72rem;color:var(--muted);margin-top:6px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;margin:0 0 16px;min-width:0}.panel-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:13px}.panel h2,.panel h3{font-size:1rem;margin:0;letter-spacing:-.02em}.panel p{color:var(--soft)}.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.quick-card{background:#faf9fc;border:1px solid var(--line);border-radius:13px;padding:16px;text-align:left}.quick-card b{display:block;font-size:.9rem}.quick-card span{display:block;color:var(--muted);font-size:.75rem;margin:4px 0 12px}.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.row-between{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.search{min-width:min(300px,100%);flex:1}.search .input{padding:10px 12px}.select{padding:10px 12px;background-color:#fff}.section-note{color:var(--muted);font-size:.78rem}.editor-list{display:grid;gap:9px;margin:16px 0}.editor-row{display:grid;grid-template-columns:minmax(170px,.7fr) minmax(240px,1.3fr);gap:18px;padding:14px;border:1px solid var(--line);border-radius:13px;background:#fff}.editor-label{font-weight:750;font-size:.82rem;overflow-wrap:anywhere}.editor-label small{display:block;color:var(--muted);font-size:.66rem;font-weight:600;margin-top:4px;overflow-wrap:anywhere}.editor-control{min-width:0}.editor-control .input,.editor-control .textarea{padding:10px 12px;font-size:.84rem}.editor-image{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.editor-image .input{flex:1;min-width:180px}.image-preview{width:46px;height:46px;object-fit:cover;border:1px solid var(--line);border-radius:9px;background:#f4f2fb}.upload-input{display:none}.editor-status{color:var(--muted);font-size:.74rem;margin-left:8px}.table-wrap{width:100%;overflow:auto}table{width:100%;border-collapse:collapse;min-width:660px}th{text-align:left;text-transform:uppercase;letter-spacing:.09em;font-size:.64rem;color:var(--muted);padding:10px;border-bottom:1px solid var(--line)}td{padding:12px 10px;border-bottom:1px solid #efedf3;vertical-align:top;font-size:.81rem}tr:last-child td{border-bottom:0}.truncate{max-width:360px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.status-pill{display:inline-flex;align-items:center;border-radius:999px;padding:4px 9px;font-size:.68rem;font-weight:800;text-transform:capitalize}.status-new,.status-pending{background:#fff4d8;color:#8a5b00}.status-published,.status-closed{background:#e9f6ed;color:#267146}.status-in_progress{background:#eeeaff;color:#4a35af}.status-rejected,.status-spam{background:#fff0f0;color:#9d3838}.empty{padding:28px 16px;text-align:center;color:var(--muted);font-size:.85rem}.card-list{display:grid;gap:11px}.item-card{border:1px solid var(--line);border-radius:13px;padding:15px;background:#fff}.item-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}.item-card h3{font-size:.95rem;margin:0 0 5px}.item-meta{font-size:.74rem;color:var(--muted);margin:0 0 10px}.item-body{white-space:pre-wrap;overflow-wrap:anywhere;color:#4f4f5d;font-size:.84rem;margin:8px 0 12px}.item-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.item-email{color:var(--purple);text-decoration:none;font-weight:700}.status-filter{min-width:150px}.contact-message{white-space:pre-wrap;overflow-wrap:anywhere;border-top:1px solid var(--line);margin-top:10px;padding-top:10px;color:#4f4f5d;font-size:.83rem}.testimonial-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(330px,.9fr);gap:16px;align-items:start}.testimonial-list{display:grid;gap:8px}.testimonial-row{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:12px}.testimonial-row b{font-size:.84rem}.testimonial-row small{display:block;color:var(--muted);font-size:.72rem;margin-top:3px}.testimonial-form{display:grid;gap:10px}.testimonial-form .field{margin:0}.check-row{display:flex;align-items:center;gap:8px;font-size:.8rem;font-weight:700}.check-row input{width:17px;height:17px;accent-color:var(--purple)}.star-preview{color:#927600;letter-spacing:2px}.footer-hint{font-size:.76rem;color:var(--muted);margin:16px 0}.toast{position:fixed;right:22px;bottom:22px;z-index:30;max-width:min(420px,calc(100vw - 34px));padding:13px 16px;border-radius:12px;background:#20173e;color:#fff;box-shadow:0 12px 35px #1b12383d;font-size:.82rem}.toast[data-kind=error]{background:#8e2d2d}.toast[data-kind=success]{background:#246a43}.hidden{display:none!important}.inline-link{color:var(--purple);font-weight:750;text-decoration:none}.muted{color:var(--muted)}.scroll-top{font-size:.8rem;color:var(--muted);margin-top:20px}@media(max-width:1050px){.app-shell{grid-template-columns:215px minmax(0,1fr)}.grid-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.quick-grid{grid-template-columns:1fr}.editor-row{grid-template-columns:1fr;gap:7px}.testimonial-layout{grid-template-columns:1fr}}@media(max-width:720px){.app-shell{grid-template-columns:1fr}.sidebar{position:static;height:auto;padding:12px 14px 10px}.sidebar .brand{margin:0 5px 10px}.nav-list{display:flex;overflow:auto;padding-bottom:3px}.nav-button{width:auto;white-space:nowrap;padding:9px 11px}.side-caption,.sidebar-bottom{display:none}.topbar{height:68px;padding:0 15px}.content{padding:16px 13px}.top-actions .site-link{display:none}.page-head{align-items:flex-start;flex-direction:column}.grid-stats{gap:8px}.stat{padding:13px}.stat-value{font-size:1.45rem}.login-card{padding:25px 21px}.panel{padding:15px}.toolbar{width:100%}.search{min-width:100%}.status-filter{flex:1}.editor-row{padding:12px}.testimonial-layout{grid-template-columns:1fr}.row-between{align-items:flex-start}.panel-head{align-items:flex-start}}
+
+  </style>
+<link href="/favicon.ico" rel="icon" type="image/x-icon"/><link href="/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/><link href="/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/><link href="/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180" type="image/png"/></head>
+<body>
+<div id="adminRoot"><main class="login-wrap"><section class="login-card"><div class="brand"><span class="brand-mark">✦</span><span>Store <em>Genies</em></span></div><p>Loading secure admin sign-in…</p></section></main></div>
+<noscript><p style="padding:2rem">JavaScript is required for the Store Genies admin dashboard.</p></noscript>
+<script>
+window.__SG_DEFAULTS_COUNTS__ = {"fields": 1333, "testimonials": 12};
+(() => {
+  'use strict';
+
+  const SUPABASE_URL = 'https://bgehnhyibyyhyeblidje.supabase.co';
+  const SUPABASE_KEY = 'sb_publishable_U7NN49WLPuld222Fd11JQQ_ubq-0-SD';
+  const ADMIN_EMAIL = 'storegenies.official@gmail.com';
+  const SESSION_KEY = 'storegenies-admin-session-v1';
+  const SITE_URL = 'https://storegenies.vercel.app';
+  const PAGE_OPTIONS = [
+    ['index', 'Home'], ['about', 'About'], ['services', 'Services'],
+    ['portfolio', 'Portfolio'], ['team', 'Team'], ['reviews', 'Reviews'],
+    ['community', 'Community'], ['faq', 'FAQ'], ['contact', 'Contact']
+  ];
+  const PAGE_LABELS = Object.fromEntries(PAGE_OPTIONS);
+  const DEFAULTS_COUNTS = window.__SG_DEFAULTS_COUNTS__ || { fields: 1333, testimonials: 12 };
+  const root = document.getElementById('adminRoot');
+  let session = null;
+  let user = null;
+  let activeView = 'overview';
+  let currentPage = 'index';
+  let currentFields = [];
+  let fieldOriginals = new Map();
+  let fieldSearch = '';
+  let testimonialEditingId = null;
+  let toastTimer = null;
+  let authBusy = false;
+
+  function el(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined && text !== null) node.textContent = String(text);
+    return node;
+  }
+  function actionButton(label, className = 'btn btn-soft', handler, type = 'button') {
+    const node = el('button', className, label);
+    node.type = type;
+    if (handler) node.addEventListener('click', handler);
+    return node;
+  }
+  function formatDate(value) {
+    const date = new Date(value);
+    if (Number.isNaN(date.getTime())) return '—';
+    return date.toLocaleString(undefined, { year: 'numeric', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  }
+  function safeMessage(text) {
+    try {
+      const parsed = JSON.parse(text);
+      return parsed.msg || parsed.message || parsed.error_description || parsed.error || text;
+    } catch (_) { return text || 'Request failed.'; }
+  }
+  function getStoredSession() {
+    try { return JSON.parse(sessionStorage.getItem(SESSION_KEY) || 'null'); }
+    catch (_) { return null; }
+  }
+  function storeSession(value) {
+    session = value;
+    try { sessionStorage.setItem(SESSION_KEY, JSON.stringify(value)); } catch (_) {}
+  }
+  function clearSession() {
+    session = null;
+    user = null;
+    try { sessionStorage.removeItem(SESSION_KEY); } catch (_) {}
+  }
+  function normaliseSession(data, previous) {
+    return {
+      access_token: data.access_token || (previous && previous.access_token),
+      refresh_token: data.refresh_token || (previous && previous.refresh_token),
+      token_type: data.token_type || 'bearer',
+      expires_at: Number(data.expires_at) || Math.floor(Date.now() / 1000) + (Number(data.expires_in) || 3600),
+      user: data.user || (previous && previous.user) || null
+    };
+  }
+
+  async function authRequest(path, body, method = 'POST') {
+    const response = await fetch(`${SUPABASE_URL}/auth/v1/${path}`, {
+      method,
+      headers: { apikey: SUPABASE_KEY, 'Content-Type': 'application/json', Accept: 'application/json' },
+      ...(body === undefined ? {} : { body: JSON.stringify(body) })
+    });
+    const text = await response.text();
+    const data = text ? (() => { try { return JSON.parse(text); } catch (_) { return {}; } })() : {};
+    if (!response.ok) throw new Error(safeMessage(text) || `Authentication failed (${response.status}).`);
+    return data;
+  }
+
+  async function refreshSession() {
+    if (!session || !session.refresh_token) throw new Error('Your session expired. Please sign in again.');
+    const data = await authRequest('token?grant_type=refresh_token', { refresh_token: session.refresh_token });
+    storeSession(normaliseSession(data, session));
+    return session;
+  }
+
+  async function validSession() {
+    if (!session || !session.access_token) throw new Error('Please sign in to continue.');
+    if (session.expires_at && session.expires_at < Math.floor(Date.now() / 1000) + 60) await refreshSession();
+    return session;
+  }
+
+  async function adminFetch(path, options = {}) {
+    const active = await validSession();
+    const headers = new Headers(options.headers || {});
+    headers.set('apikey', SUPABASE_KEY);
+    headers.set('Authorization', `Bearer ${active.access_token}`);
+    headers.set('Accept', 'application/json');
+    if (options.body !== undefined && !(options.body instanceof Blob) && !headers.has('Content-Type')) {
+      headers.set('Content-Type', 'application/json');
+    }
+    const response = await fetch(`${SUPABASE_URL}${path}`, { ...options, headers });
+    if (response.status === 401 && active.refresh_token && !options._didRefresh) {
+      await refreshSession();
+      return adminFetch(path, { ...options, _didRefresh: true });
+    }
+    return response;
+  }
+
+  async function readResponse(response) {
+    const text = await response.text();
+    if (!response.ok) throw new Error(safeMessage(text) || `Request failed (${response.status}).`);
+    if (!text) return null;
+    try { return JSON.parse(text); } catch (_) { return text; }
+  }
+
+  function queryPath(table, params = {}) {
+    const url = new URL(`/rest/v1/${table}`, SUPABASE_URL);
+    Object.entries(params).forEach(([key, value]) => {
+      if (value !== undefined && value !== null && value !== '') url.searchParams.set(key, String(value));
+    });
+    return `${url.pathname}${url.search}`;
+  }
+
+  async function getRows(table, params = {}) {
+    const response = await adminFetch(queryPath(table, params));
+    const result = await readResponse(response);
+    return Array.isArray(result) ? result : [];
+  }
+
+  async function writeRows(table, method, params, payload, prefer = 'return=minimal') {
+    const path = queryPath(table, params);
+    const response = await adminFetch(path, {
+      method,
+      headers: { 'Content-Type': 'application/json', Prefer: prefer },
+      body: JSON.stringify(payload)
+    });
+    return readResponse(response);
+  }
+
+  async function getCount(table, filters = {}) {
+    const url = new URL(`/rest/v1/${table}`, SUPABASE_URL);
+    url.searchParams.set('select', 'id');
+    Object.entries(filters).forEach(([key, value]) => url.searchParams.set(key, value));
+    const response = await adminFetch(`${url.pathname}${url.search}`, { headers: { Prefer: 'count=exact', Range: '0-0' } });
+    if (!response.ok) throw new Error('Could not count records.');
+    const range = response.headers.get('content-range') || '';
+    const total = Number(range.split('/').pop());
+    return Number.isFinite(total) ? total : 0;
+  }
+
+  async function verifyAdmin() {
+    await validSession();
+    if (!session.user || !session.user.email) {
+      const response = await adminFetch('/auth/v1/user');
+      session.user = await readResponse(response);
+      storeSession(session);
+    }
+    user = session.user;
+    if (!user.email || user.email.toLowerCase() !== ADMIN_EMAIL) {
+      throw new Error(`Access is restricted to ${ADMIN_EMAIL}.`);
+    }
+    const response = await adminFetch('/rest/v1/rpc/is_site_admin', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}'
+    });
+    const allowed = await readResponse(response);
+    if (allowed !== true) throw new Error('This verified account is not on the Store Genies admin allow-list.');
+    return user;
+  }
+
+  function renderSignIn(errorText = '', noticeText = '') {
+    if (!root) return;
+    root.className = '';
+    root.innerHTML = `
+      <main class="login-wrap">
+        <section class="login-card" aria-labelledby="loginTitle">
+          <a class="brand" href="${SITE_URL}/" aria-label="Store Genies home"><span class="brand-mark" aria-hidden="true">✦</span><span>Store <em>Genies</em> <span class="muted">/ Admin</span></span></a>
+          <span class="eyebrow">Private workspace</span>
+          <h1 id="loginTitle">Sign in to your admin dashboard</h1>
+          <p class="login-intro">Manage website content, reviews, community moderation and project enquiries. Only verified, allow-listed admins can access records.</p>
+          <div id="loginMessage" role="status" aria-live="polite" class="${errorText ? 'login-error' : (noticeText ? 'login-notice' : 'hidden')}">${escapeHtml(errorText || noticeText)}</div>
+          <label class="field"><span class="sr-only">Admin email</span><input class="input" id="adminEmail" type="email" value="${ADMIN_EMAIL}" readonly aria-label="Admin email"></label>
+          <form id="passwordForm">
+            <label class="field"><span class="sr-only">Password</span><input class="input" id="adminPassword" type="password" autocomplete="current-password" minlength="8" placeholder="Admin password" required aria-label="Admin password"></label>
+            <button class="btn btn-primary btn-full" id="passwordSubmit" type="submit">Sign in with password</button>
+          </form>
+          <div class="login-actions"><button class="btn btn-soft btn-full" id="magicLinkButton" type="button">Email me a secure sign-in link</button></div>
+          <p class="login-small"><b>First time here?</b> An owner must first invite or create this exact email in Supabase Auth, apply the CMS SQL migration, and allow the production redirect URL. This screen has no public sign-up. See <b>ADMIN-DEPLOYMENT-GUIDE.md</b> in the update package.</p>
+        </section>
+      </main>`;
+    const passwordForm = document.getElementById('passwordForm');
+    const magicButton = document.getElementById('magicLinkButton');
+    passwordForm.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (authBusy) return;
+      const password = document.getElementById('adminPassword').value;
+      if (!password) return;
+      setAuthBusy(true);
+      setLoginMessage('', 'Signing in securely…');
+      try {
+        const data = await authRequest('token?grant_type=password', { email: ADMIN_EMAIL, password });
+        storeSession(normaliseSession(data));
+        await finishSignIn();
+      } catch (error) {
+        clearSession();
+        setLoginMessage(error.message || 'Could not sign in. Check the email, password, and Auth setup.', 'error');
+        setAuthBusy(false);
+      }
+    });
+    magicButton.addEventListener('click', async () => {
+      if (authBusy) return;
+      setAuthBusy(true);
+      setLoginMessage('', 'Sending a secure sign-in link…');
+      try {
+        const redirect = `${window.location.origin}${window.location.pathname || '/admin'}`;
+        const path = `otp?redirect_to=${encodeURIComponent(redirect)}`;
+        await authRequest(path, { email: ADMIN_EMAIL, create_user: false });
+        setLoginMessage('', `If ${ADMIN_EMAIL} already exists in Supabase Auth and the redirect is allow-listed, a one-time sign-in link is on its way. Check your inbox and spam folder.`);
+      } catch (error) {
+        setLoginMessage(`${error.message} If this is the first login, invite ${ADMIN_EMAIL} in Supabase Auth > Users and add the admin URL to Auth redirect allow-list.`, 'error');
+      } finally { setAuthBusy(false); }
+    });
+  }
+
+  function escapeHtml(value) {
+    return String(value || '').replace(/[&<>"']/g, character => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[character]);
+  }
+  function setAuthBusy(busy) {
+    authBusy = busy;
+    const passwordButton = document.getElementById('passwordSubmit');
+    const magicButton = document.getElementById('magicLinkButton');
+    if (passwordButton) passwordButton.disabled = busy;
+    if (magicButton) magicButton.disabled = busy;
+  }
+  function setLoginMessage(message, kind = '') {
+    const box = document.getElementById('loginMessage');
+    if (!box) return;
+    box.textContent = message;
+    box.className = message ? (kind === 'error' ? 'login-error' : 'login-notice') : 'hidden';
+  }
+
+  async function finishSignIn() {
+    try {
+      await verifyAdmin();
+      renderDashboard();
+      await renderView(activeView);
+    } catch (error) {
+      clearSession();
+      renderSignIn(error.message || 'Could not verify this admin account.', '');
+    }
+  }
+
+  function showToast(message, kind = 'success') {
+    let toast = document.getElementById('adminToast');
+    if (!toast) {
+      toast = el('div', 'toast');
+      toast.id = 'adminToast';
+      toast.setAttribute('role', 'status');
+      document.body.appendChild(toast);
+    }
+    toast.textContent = message;
+    toast.dataset.kind = kind;
+    toast.classList.remove('hidden');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.add('hidden'), 4200);
+  }
+
+  function renderDashboard() {
+    root.className = '';
+    root.innerHTML = `
+      <div class="app-shell">
+        <aside class="sidebar">
+          <a class="brand" href="${SITE_URL}/"><span class="brand-mark" aria-hidden="true">✦</span><span>Store <em>Genies</em></span></a>
+          <div class="side-caption">Admin workspace</div>
+          <nav class="nav-list" aria-label="Admin sections">
+            <button class="nav-button" type="button" data-view="overview"><span class="nav-icon" aria-hidden="true">⌂</span>Overview</button>
+            <button class="nav-button" type="button" data-view="editor"><span class="nav-icon" aria-hidden="true">✎</span>Site editor</button>
+            <button class="nav-button" type="button" data-view="testimonials"><span class="nav-icon" aria-hidden="true">★</span>Testimonials</button>
+            <button class="nav-button" type="button" data-view="community"><span class="nav-icon" aria-hidden="true">☷</span>Community</button>
+            <button class="nav-button" type="button" data-view="enquiries"><span class="nav-icon" aria-hidden="true">✉</span>Enquiries</button>
+          </nav>
+          <div class="sidebar-bottom"><strong id="signedInEmail">${escapeHtml(user && user.email)}</strong><button class="side-signout" id="signOutButton" type="button">Sign out</button></div>
+        </aside>
+        <div class="main-area">
+          <header class="topbar">
+            <div><div class="top-title" id="topTitle">Overview</div><div class="top-sub">Store Genies · secure CMS</div></div>
+            <div class="top-actions"><a class="site-link" href="${SITE_URL}/" target="_blank" rel="noopener">View public site ↗</a></div>
+          </header>
+          <main class="content" id="viewContent" tabindex="-1"></main>
+        </div>
+      </div>`;
+    root.querySelectorAll('[data-view]').forEach(button => button.addEventListener('click', () => {
+      activeView = button.dataset.view;
+      root.querySelectorAll('.nav-button').forEach(nav => nav.classList.toggle('active', nav.dataset.view === activeView));
+      renderView(activeView);
+    }));
+    document.getElementById('signOutButton').addEventListener('click', signOut);
+    root.querySelector(`[data-view="${activeView}"]`)?.classList.add('active');
+  }
+
+  function panel(title, body = '') {
+    const section = el('section', 'panel');
+    const head = el('div', 'panel-head');
+    head.appendChild(el('h2', '', title));
+    section.append(head);
+    if (body) section.appendChild(el('div', '', body));
+    return section;
+  }
+  function pageHeading(title, description, action = null) {
+    const head = el('div', 'page-head');
+    const copy = el('div');
+    copy.append(el('h1', '', title), el('p', '', description));
+    head.append(copy);
+    if (action) head.appendChild(action);
+    return head;
+  }
+  function emptyState(text) { return el('div', 'empty', text); }
+  function setCurrentTitle(view) {
+    const labels = { overview: 'Overview', editor: 'Site editor', testimonials: 'Testimonials', community: 'Community moderation', enquiries: 'Contact enquiries' };
+    const title = document.getElementById('topTitle');
+    if (title) title.textContent = labels[view] || 'Admin';
+  }
+  async function renderView(view) {
+    activeView = view;
+    setCurrentTitle(view);
+    const content = document.getElementById('viewContent');
+    if (!content) return;
+    content.replaceChildren(el('div', 'empty', 'Loading secure admin data…'));
+    try {
+      if (view === 'overview') await renderOverview(content);
+      else if (view === 'editor') await renderEditor(content);
+      else if (view === 'testimonials') await renderTestimonials(content);
+      else if (view === 'community') await renderCommunity(content);
+      else if (view === 'enquiries') await renderEnquiries(content);
+    } catch (error) {
+      content.replaceChildren();
+      const notice = el('div', 'notice notice-warn', `Could not load this section: ${error.message || 'Unknown error'}. Confirm the CMS SQL migration is applied and this verified email is allow-listed.`);
+      content.appendChild(notice);
+    }
+  }
+
+  async function safeCount(table, filters) {
+    try { return await getCount(table, filters); } catch (_) { return null; }
+  }
+  async function renderOverview(content) {
+    const [newEnquiries, pendingPosts, pendingComments, fields, testimonials] = await Promise.all([
+      safeCount('contact_enquiries', { status: 'eq.new' }),
+      safeCount('community_posts', { status: 'eq.pending' }),
+      safeCount('community_comments', { status: 'eq.pending' }),
+      safeCount('site_content_fields'),
+      safeCount('site_testimonials')
+    ]);
+    content.replaceChildren();
+    content.appendChild(pageHeading('Good day, Store Genies', 'A single workspace for the public site, seller discussions and incoming project requests.'));
+    const stats = el('div', 'grid-stats');
+    [
+      ['New enquiries', newEnquiries, 'Private website submissions'],
+      ['Posts to review', pendingPosts, 'Only approved posts are public'],
+      ['Comments to review', pendingComments, 'Pending until approved'],
+      ['CMS fields', fields, `${testimonials === null ? '—' : testimonials} testimonials in the CMS`]
+    ].forEach(([label, value, note]) => {
+      const card = el('article', 'stat');
+      card.append(el('div', 'stat-label', label), el('div', 'stat-value', value === null ? '—' : value), el('div', 'stat-note', note));
+      stats.appendChild(card);
+    });
+    content.appendChild(stats);
+    const quick = el('section', 'panel');
+    const ph = el('div', 'panel-head'); ph.appendChild(el('h2', '', 'Pick up where you left off')); quick.appendChild(ph);
+    const grid = el('div', 'quick-grid');
+    [
+      ['Edit site content', 'Update page copy, links, SEO fields and images.', 'editor', 'Open site editor'],
+      ['Review seller activity', 'Approve genuine Community posts and comments.', 'community', 'Open moderation'],
+      ['Reply to project leads', 'Read and track contact form enquiries.', 'enquiries', 'Open enquiries']
+    ].forEach(([title, text, view, label]) => {
+      const card = el('div', 'quick-card'); card.append(el('b', '', title), el('span', '', text));
+      card.appendChild(actionButton(label, 'btn btn-soft btn-small', () => {
+        activeView = view;
+        root.querySelectorAll('.nav-button').forEach(nav => nav.classList.toggle('active', nav.dataset.view === view));
+        renderView(view);
+      })); grid.appendChild(card);
+    });
+    quick.appendChild(grid); content.appendChild(quick);
+    const note = el('div', 'notice', 'Public pages retain their current static copy as a fallback. CMS changes take effect after saving and may take a short moment to appear on the live site.');
+    content.appendChild(note);
+  }
+
+  async function renderEditor(content) {
+    content.replaceChildren();
+    const heading = pageHeading('Site editor', 'Edit structured page fields and SEO metadata. Upload an image, then save its new URL with the page changes.');
+    content.appendChild(heading);
+    const toolbar = el('div', 'row-between');
+    const controls = el('div', 'toolbar');
+    const pageSelect = el('select', 'select'); pageSelect.setAttribute('aria-label', 'Choose a website page');
+    PAGE_OPTIONS.forEach(([slug, label]) => { const option = el('option', '', label); option.value = slug; pageSelect.appendChild(option); });
+    pageSelect.value = currentPage;
+    const searchWrap = el('label', 'search');
+    const search = el('input', 'input'); search.type = 'search'; search.placeholder = 'Search field labels or text'; search.value = fieldSearch;
+    search.setAttribute('aria-label', 'Search CMS fields'); searchWrap.appendChild(search);
+    controls.append(pageSelect, searchWrap);
+    const actions = el('div', 'toolbar');
+    const refreshButton = actionButton('Reload page fields', 'btn btn-soft btn-small', () => loadPage(currentPage));
+    const saveButton = actionButton('Save changes', 'btn btn-primary btn-small', saveFields);
+    saveButton.id = 'saveFieldsButton'; saveButton.disabled = true;
+    const saveStatus = el('span', 'editor-status', ''); saveStatus.id = 'editorStatus';
+    actions.append(refreshButton, saveButton, saveStatus);
+    toolbar.append(controls, actions); content.appendChild(toolbar);
+    const helper = el('p', 'section-note', 'Page text is edited as plain, structured fields; formatting and layout stay in the site design. Use the image upload control for a new image, or paste an image URL.');
+    content.appendChild(helper);
+    const seedPanel = el('div', 'notice notice-warn hidden'); seedPanel.id = 'seedPanel'; content.appendChild(seedPanel);
+    const listPanel = el('section', 'panel');
+    const panelHead = el('div', 'panel-head');
+    const title = el('h2', '', `${PAGE_LABELS[currentPage]} page fields`); title.id = 'editorPageTitle';
+    panelHead.appendChild(title); listPanel.appendChild(panelHead);
+    const list = el('div', 'editor-list'); list.id = 'editorList'; list.appendChild(emptyState('Loading fields…')); listPanel.appendChild(list);
+    content.appendChild(listPanel);
+
+    pageSelect.addEventListener('change', () => { currentPage = pageSelect.value; loadPage(currentPage); });
+    search.addEventListener('input', () => { fieldSearch = search.value.trim().toLowerCase(); drawFields(); });
+    await loadPage(currentPage);
+
+    async function loadPage(slug) {
+      const fieldList = document.getElementById('editorList');
+      if (!fieldList) return;
+      fieldList.replaceChildren(emptyState('Loading page fields…'));
+      const heading = document.getElementById('editorPageTitle');
+      if (heading) heading.textContent = `${PAGE_LABELS[slug] || slug} page fields`;
+      currentFields = await getRows('site_content_fields', {
+        select: 'field_key,page_slug,label,field_type,value,sort_order,updated_at',
+        page_slug: `eq.${slug}`, order: 'sort_order.asc', limit: '1000'
+      });
+      fieldOriginals = new Map(currentFields.map(row => [row.field_key, row.value]));
+      drawFields();
+      const [count, reviewCount] = await Promise.all([safeCount('site_content_fields'), safeCount('site_testimonials')]);
+      const seedPanel = document.getElementById('seedPanel');
+      if (seedPanel && (count === null || reviewCount === null)) {
+        seedPanel.classList.remove('hidden'); seedPanel.textContent = 'The CMS schema is missing or not reachable. Apply CMS-SUPABASE-MIGRATION.sql before initializing page content.';
+      } else if (seedPanel && (count < DEFAULTS_COUNTS.fields || reviewCount < DEFAULTS_COUNTS.testimonials)) {
+        seedPanel.classList.remove('hidden'); seedPanel.replaceChildren();
+        seedPanel.append(el('b', '', 'First-run content setup'), el('span', '', ' — Load the current approved site copy and testimonials into the CMS. Existing saved fields are kept; this only fills missing defaults.'));
+        seedPanel.appendChild(actionButton('Load missing site defaults', 'btn btn-primary btn-small', initializeContent));
+      } else if (seedPanel) seedPanel.classList.add('hidden');
+    }
+
+    function drawFields() {
+      const fieldList = document.getElementById('editorList');
+      if (!fieldList) return;
+      fieldList.replaceChildren();
+      const visible = currentFields.filter(row => !fieldSearch || `${row.label} ${row.field_key} ${row.value}`.toLowerCase().includes(fieldSearch));
+      if (!visible.length) {
+        fieldList.appendChild(emptyState(currentFields.length ? 'No fields match that search.' : 'No CMS fields are loaded for this page yet. Run first-run content setup when it is available.'));
+        updateSaveState(); return;
+      }
+      visible.forEach(row => {
+        const line = el('div', 'editor-row');
+        const labelBox = el('div');
+        labelBox.append(el('div', 'editor-label', row.label || row.field_key), el('small', '', `${row.field_type.replace('_', ' ')} · ${row.field_key}`));
+        const controlBox = el('div', 'editor-control');
+        let input;
+        if (row.field_type === 'textarea' || row.field_type === 'meta_description' || String(row.value || '').length > 140) {
+          input = el('textarea', 'textarea'); input.rows = Math.min(6, Math.max(2, Math.ceil(String(row.value || '').length / 100)));
+        } else {
+          input = el('input', 'input'); input.type = 'text';
+        }
+        input.value = row.value || ''; input.maxLength = 5000;
+        input.setAttribute('aria-label', row.label || row.field_key);
+        input.placeholder = row.field_type === 'url' ? 'https://… or /page' : '';
+        if (row.field_type === 'image') {
+          const wrap = el('div', 'editor-image');
+          const preview = el('img', 'image-preview'); preview.alt = ''; preview.loading = 'lazy';
+          const updatePreview = () => {
+            const value = input.value.trim();
+            if (isSafeImageUrl(value)) { preview.src = value.startsWith('/') || /^https?:/i.test(value) ? value : `/${value}`; preview.classList.remove('hidden'); }
+            else { preview.removeAttribute('src'); preview.classList.add('hidden'); }
+          };
+          const upload = el('input', 'upload-input'); upload.type = 'file'; upload.accept = 'image/jpeg,image/png,image/webp,image/gif';
+          const uploadLabel = el('label', 'btn btn-soft btn-small', 'Upload image'); uploadLabel.appendChild(upload);
+          upload.addEventListener('change', async () => {
+            const file = upload.files && upload.files[0]; if (!file) return;
+            try {
+              const url = await uploadImage(file, row.page_slug);
+              input.value = url; input.dispatchEvent(new Event('input', { bubbles: true })); updatePreview();
+              showToast('Image uploaded. Save page changes to publish the URL.', 'success');
+            } catch (error) { showToast(error.message || 'Image upload failed.', 'error'); }
+            finally { upload.value = ''; }
+          });
+          input.addEventListener('input', updatePreview); updatePreview();
+          wrap.append(input, preview, uploadLabel); controlBox.appendChild(wrap);
+        } else controlBox.appendChild(input);
+        input.addEventListener('input', () => {
+          row.value = input.value;
+          line.classList.toggle('is-dirty', row.value !== fieldOriginals.get(row.field_key));
+          updateSaveState();
+        });
+        line.append(labelBox, controlBox); fieldList.appendChild(line);
+      });
+      updateSaveState();
+    }
+
+    function updateSaveState() {
+      const button = document.getElementById('saveFieldsButton');
+      const status = document.getElementById('editorStatus');
+      const dirty = currentFields.filter(row => row.value !== fieldOriginals.get(row.field_key)).length;
+      if (button) button.disabled = dirty === 0;
+      if (status) status.textContent = dirty ? `${dirty} unsaved change${dirty === 1 ? '' : 's'}` : 'All changes saved';
+    }
+
+    async function saveFields() {
+      const dirty = currentFields.filter(row => row.value !== fieldOriginals.get(row.field_key));
+      if (!dirty.length) return;
+      const button = document.getElementById('saveFieldsButton');
+      if (button) { button.disabled = true; button.textContent = 'Saving…'; }
+      try {
+        const payload = dirty.map(row => ({
+          field_key: row.field_key, page_slug: row.page_slug, label: row.label,
+          field_type: row.field_type, value: row.value, sort_order: row.sort_order,
+          updated_at: new Date().toISOString(), updated_by: user && user.id
+        }));
+        await writeRows('site_content_fields', 'POST', { on_conflict: 'field_key' }, payload, 'resolution=merge-duplicates,return=minimal');
+        dirty.forEach(row => fieldOriginals.set(row.field_key, row.value));
+        showToast('Page changes saved. The public page will refresh its CMS fields on next load.', 'success');
+      } catch (error) { showToast(error.message || 'Could not save these fields.', 'error'); }
+      finally { if (button) { button.textContent = 'Save changes'; button.disabled = false; } updateSaveState(); }
+    }
+  }
+
+  function isSafeImageUrl(value) {
+    const text = String(value || '').trim();
+    if (!text || text.startsWith('//') || /^\s*javascript:/i.test(text) || /^\s*data:/i.test(text)) return false;
+    return text.startsWith('/') || text.startsWith('./') || text.startsWith('assets/') || /^https?:\/\//i.test(text);
+  }
+  async function uploadImage(file, slug) {
+    const allowed = ['image/jpeg', 'image/png', 'image/webp', 'image/gif'];
+    if (!allowed.includes(file.type)) throw new Error('Choose a JPEG, PNG, WebP or GIF image.');
+    if (file.size > 8 * 1024 * 1024) throw new Error('Image must be 8 MB or smaller.');
+    const extension = ({ 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'image/gif': 'gif' })[file.type];
+    const id = (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : `${Date.now()}-${Math.random().toString(16).slice(2)}`;
+    const objectPath = `images/${slug}/${id}.${extension}`;
+    const encodedPath = objectPath.split('/').map(encodeURIComponent).join('/');
+    const response = await adminFetch(`/storage/v1/object/site-media/${encodedPath}`, {
+      method: 'POST', headers: { 'Content-Type': file.type, 'x-upsert': 'false' }, body: file
+    });
+    await readResponse(response);
+    return `${SUPABASE_URL}/storage/v1/object/public/site-media/${encodedPath}`;
+  }
+
+  async function initializeContent() {
+    if (!confirm('Load the existing public page copy and reviews into the CMS? Saved values are preserved; missing default records are added.')) return;
+    const button = document.querySelector('#seedPanel button');
+    if (button) { button.disabled = true; button.textContent = 'Loading…'; }
+    try {
+      const response = await fetch('/assets/data/cms-defaults.json', { cache: 'no-store' });
+      if (!response.ok) throw new Error('The CMS defaults file could not be loaded from the site package.');
+      const data = await response.json();
+      const fields = (data.fields || []).map(field => ({ ...field, updated_at: new Date().toISOString(), updated_by: user && user.id }));
+      const batchSize = 90;
+      for (let index = 0; index < fields.length; index += batchSize) {
+        const batch = fields.slice(index, index + batchSize);
+        await writeRows('site_content_fields', 'POST', { on_conflict: 'field_key' }, batch, 'resolution=ignore-duplicates,return=minimal');
+        if (button) button.textContent = `Loading ${Math.min(index + batchSize, fields.length)} of ${fields.length} fields…`;
+      }
+      const testimonials = (data.testimonials || []).map(row => ({ ...row, updated_at: new Date().toISOString(), updated_by: user && user.id }));
+      if (testimonials.length) await writeRows('site_testimonials', 'POST', { on_conflict: 'id' }, testimonials, 'resolution=ignore-duplicates,return=minimal');
+      showToast(`CMS initialized with ${fields.length} site fields and ${testimonials.length} existing testimonials.`, 'success');
+      await renderView('editor');
+    } catch (error) {
+      showToast(error.message || 'CMS initialization failed.', 'error');
+      if (button) { button.disabled = false; button.textContent = 'Load missing site defaults'; }
+    }
+  }
+
+  async function renderTestimonials(content) {
+    content.replaceChildren();
+    const addButton = actionButton('+ Add testimonial', 'btn btn-primary', () => openTestimonialForm(null));
+    content.appendChild(pageHeading('Testimonials', 'Manage the client reviews shown on the homepage and Reviews page.', addButton));
+    const panel = el('section', 'panel');
+    const head = el('div', 'panel-head'); head.append(el('h2', '', 'Review library'), el('span', 'section-note', 'Only published reviews appear publicly.')); panel.appendChild(head);
+    const list = el('div', 'testimonial-list'); list.id = 'testimonialList'; list.appendChild(emptyState('Loading testimonials…')); panel.appendChild(list); content.appendChild(panel);
+    await loadTestimonials();
+
+    async function loadTestimonials() {
+      const target = document.getElementById('testimonialList'); if (!target) return;
+      const rows = await getRows('site_testimonials', {
+        select: 'id,display_name,initials,platform,category,service,quote,rating,is_published,homepage_featured,sort_order,created_at,updated_at',
+        order: 'sort_order.asc,created_at.desc', limit: '1000'
+      });
+      target.replaceChildren();
+      if (!rows.length) { target.appendChild(emptyState('No testimonial records yet. Use first-run content setup in the Site editor to load the current public testimonials.')); return; }
+      rows.forEach(row => {
+        const item = el('div', 'testimonial-row');
+        const copy = el('div');
+        copy.append(el('b', '', row.display_name), el('small', '', `${row.platform || 'Platform not set'} · ${row.service || 'Service not set'} · ${row.rating}/5`));
+        copy.append(el('small', 'truncate', row.quote));
+        const controls = el('div', 'row');
+        controls.append(el('span', `status-pill ${row.is_published ? 'status-published' : 'status-pending'}`, row.is_published ? 'Published' : 'Draft'));
+        if (row.homepage_featured) controls.append(el('span', 'status-pill status-in_progress', 'Homepage'));
+        controls.append(actionButton('Edit', 'btn btn-soft btn-small', () => openTestimonialForm(row)));
+        item.append(copy, controls); target.appendChild(item);
+      });
+    }
+
+    function openTestimonialForm(row) {
+      testimonialEditingId = row ? row.id : null;
+      const modal = el('div', 'modal-backdrop'); modal.id = 'testimonialModal';
+      const box = el('section', 'modal-box panel'); box.setAttribute('role', 'dialog'); box.setAttribute('aria-modal', 'true');
+      const head = el('div', 'panel-head'); head.append(el('h2', '', row ? 'Edit testimonial' : 'Add testimonial'));
+      head.appendChild(actionButton('Close', 'btn btn-soft btn-small', () => modal.remove())); box.appendChild(head);
+      const form = el('form', 'testimonial-form');
+      function addTextField(labelText, name, value, opts = {}) {
+        const wrapper = el('label', 'field'); wrapper.appendChild(el('span', '', labelText));
+        const input = opts.textarea ? el('textarea', 'textarea') : el('input', 'input');
+        if (opts.textarea) { input.rows = 5; input.maxLength = opts.max || 2500; }
+        else { input.type = opts.type || 'text'; input.maxLength = opts.max || 150; }
+        input.name = name; input.value = value || ''; input.required = !!opts.required;
+        if (opts.min) input.min = opts.min; if (opts.maxValue) input.max = opts.maxValue;
+        wrapper.appendChild(input); form.appendChild(wrapper); return input;
+      }
+      const displayName = addTextField('Display name', 'display_name', row && row.display_name, { max: 80, required: true });
+      const initials = addTextField('Initials/avatar label', 'initials', row && row.initials, { max: 12 });
+      addTextField('Platform', 'platform', row && row.platform, { max: 80 });
+      addTextField('Category or product type', 'category', row && row.category, { max: 120 });
+      addTextField('Service', 'service', row && row.service, { max: 120 });
+      const quote = addTextField('Review quote', 'quote', row && row.quote, { textarea: true, required: true, max: 2500 });
+      const rating = addTextField('Rating (1–5)', 'rating', row ? row.rating : 5, { type: 'number', min: 1, maxValue: 5, required: true });
+      const order = addTextField('Display order', 'sort_order', row ? row.sort_order : 99, { type: 'number', min: 0, maxValue: 10000, required: true });
+      const publishedWrap = el('label', 'check-row'); const published = el('input'); published.type = 'checkbox'; published.name = 'is_published'; published.checked = row ? !!row.is_published : false;
+      publishedWrap.append(published, el('span', '', 'Published on public site')); form.appendChild(publishedWrap);
+      const featuredWrap = el('label', 'check-row'); const featured = el('input'); featured.type = 'checkbox'; featured.name = 'homepage_featured'; featured.checked = row ? !!row.homepage_featured : false;
+      featuredWrap.append(featured, el('span', '', 'Feature on homepage (up to 3 show)')); form.appendChild(featuredWrap);
+      const buttons = el('div', 'row'); const save = actionButton(row ? 'Save testimonial' : 'Add testimonial', 'btn btn-primary', null, 'submit'); save.type = 'submit';
+      buttons.append(save, actionButton('Cancel', 'btn btn-soft', () => modal.remove())); form.appendChild(buttons);
+      form.addEventListener('submit', async event => {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+        const payload = {
+          display_name: displayName.value.trim(), initials: initials.value.trim(),
+          platform: form.elements.namedItem('platform').value.trim(), category: form.elements.namedItem('category').value.trim(),
+          service: form.elements.namedItem('service').value.trim(), quote: quote.value.trim(),
+          rating: Number(rating.value), sort_order: Number(order.value),
+          is_published: published.checked, homepage_featured: published.checked && featured.checked,
+          updated_at: new Date().toISOString(), updated_by: user && user.id
+        };
+        save.disabled = true; save.textContent = 'Saving…';
+        try {
+          if (testimonialEditingId) await writeRows('site_testimonials', 'PATCH', { id: `eq.${testimonialEditingId}` }, payload);
+          else await writeRows('site_testimonials', 'POST', {}, payload);
+          modal.remove(); showToast('Testimonial saved.', 'success'); await loadTestimonials();
+        } catch (error) { showToast(error.message || 'Could not save testimonial.', 'error'); save.disabled = false; save.textContent = 'Save testimonial'; }
+      });
+      modal.appendChild(box); document.body.appendChild(modal); displayName.focus();
+    }
+
+  }
+
+  async function renderCommunity(content) {
+    content.replaceChildren();
+    content.appendChild(pageHeading('Community moderation', 'Review authentic seller submissions. Posts and comments remain private until you publish them.'));
+    const filters = el('div', 'toolbar');
+    const select = el('select', 'select status-filter');
+    [['pending', 'Pending review'], ['published', 'Published'], ['rejected', 'Rejected'], ['all', 'All statuses']].forEach(([value, label]) => { const option = el('option', '', label); option.value = value; select.appendChild(option); });
+    const reload = actionButton('Refresh moderation queue', 'btn btn-soft btn-small', () => loadCommunity()); filters.append(select, reload); content.appendChild(filters);
+    const postsPanel = el('section', 'panel'); const commentsPanel = el('section', 'panel');
+    postsPanel.append(el('div', 'panel-head'), el('div', 'card-list')); commentsPanel.append(el('div', 'panel-head'), el('div', 'card-list'));
+    postsPanel.querySelector('.panel-head').append(el('h2', '', 'Community posts'), el('span', 'section-note', 'Approve only genuine submissions.'));
+    commentsPanel.querySelector('.panel-head').append(el('h2', '', 'Community comments'));
+    postsPanel.querySelector('.card-list').id = 'postsList'; commentsPanel.querySelector('.card-list').id = 'commentsList';
+    content.append(postsPanel, commentsPanel);
+    select.addEventListener('change', loadCommunity);
+    await loadCommunity();
+
+    async function loadCommunity() {
+      const [posts, comments] = await Promise.all([
+        getRows('community_posts', { select: 'id,title,body,display_name,author_email,status,created_at', order: 'created_at.desc', limit: '1000' }),
+        getRows('community_comments', { select: 'id,post_id,body,display_name,author_email,status,created_at', order: 'created_at.desc', limit: '1000' })
+      ]);
+      const filter = select.value;
+      const postTitle = new Map(posts.map(post => [post.id, post.title]));
+      const postRows = posts.filter(row => filter === 'all' || row.status === filter);
+      const commentRows = comments.filter(row => filter === 'all' || row.status === filter);
+      const postList = document.getElementById('postsList'); const commentList = document.getElementById('commentsList');
+      postList.replaceChildren(); commentList.replaceChildren();
+      if (!postRows.length) postList.appendChild(emptyState('No posts in this moderation filter.'));
+      postRows.forEach(row => postList.appendChild(moderationCard(row, 'post')));
+      if (!commentRows.length) commentList.appendChild(emptyState('No comments in this moderation filter.'));
+      commentRows.forEach(row => commentList.appendChild(moderationCard(row, 'comment', postTitle.get(row.post_id) || 'Original post')));
+    }
+
+    function moderationCard(row, kind, parentTitle = '') {
+      const card = el('article', 'item-card');
+      const top = el('div', 'item-card-head'); const copy = el('div');
+      copy.append(el('h3', '', kind === 'post' ? row.title : `Comment on: ${parentTitle}`));
+      const meta = el('p', 'item-meta', `${row.display_name || 'Seller'} · ${formatDate(row.created_at)} · `);
+      const email = el('a', 'item-email', row.author_email || 'email unavailable');
+      if (row.author_email) email.href = `mailto:${encodeURIComponent(row.author_email)}`;
+      meta.appendChild(email); copy.appendChild(meta);
+      top.append(copy, el('span', `status-pill status-${row.status}`, row.status)); card.appendChild(top);
+      card.appendChild(el('p', 'item-body', row.body));
+      const actions = el('div', 'item-actions');
+      if (row.status !== 'published') actions.appendChild(actionButton('Approve / publish', 'btn btn-primary btn-small', () => updateStatus(kind === 'post' ? 'community_posts' : 'community_comments', row.id, 'published')));
+      if (row.status !== 'rejected') actions.appendChild(actionButton('Reject', 'btn btn-danger btn-small', () => updateStatus(kind === 'post' ? 'community_posts' : 'community_comments', row.id, 'rejected')));
+      if (row.status !== 'pending') actions.appendChild(actionButton('Return to pending', 'btn btn-soft btn-small', () => updateStatus(kind === 'post' ? 'community_posts' : 'community_comments', row.id, 'pending')));
+      card.appendChild(actions); return card;
+    }
+
+    async function updateStatus(table, id, status) {
+      try {
+        await writeRows(table, 'PATCH', { id: `eq.${id}` }, { status });
+        showToast(`Status changed to ${status}.`, 'success'); await loadCommunity();
+      } catch (error) { showToast(error.message || 'Could not update moderation status.', 'error'); }
+    }
+  }
+
+  async function renderEnquiries(content) {
+    content.replaceChildren();
+    content.appendChild(pageHeading('Contact enquiries', 'Website requests are saved here and still sent by email to Store Genies. Keep replies in your usual email inbox.'));
+    const toolbar = el('div', 'toolbar');
+    const select = el('select', 'select status-filter');
+    [['all', 'All enquiries'], ['new', 'New'], ['in_progress', 'In progress'], ['closed', 'Closed'], ['spam', 'Spam']].forEach(([value, label]) => { const option = el('option', '', label); option.value = value; select.appendChild(option); });
+    toolbar.append(select, actionButton('Refresh enquiries', 'btn btn-soft btn-small', () => loadEnquiries())); content.appendChild(toolbar);
+    const panel = el('section', 'panel'); panel.append(el('div', 'panel-head'), el('div', 'card-list')); panel.querySelector('.panel-head').append(el('h2', '', 'Inbox'), el('span', 'section-note', 'Only the allow-listed admin can read these details.'));
+    panel.querySelector('.card-list').id = 'enquiriesList'; content.appendChild(panel);
+    select.addEventListener('change', loadEnquiries);
+    await loadEnquiries();
+
+    async function loadEnquiries() {
+      const rows = await getRows('contact_enquiries', { select: 'id,name,email,platform,goal,message,status,created_at,updated_at', order: 'created_at.desc', limit: '1000' });
+      const filter = select.value; const visible = rows.filter(row => filter === 'all' || row.status === filter);
+      const list = document.getElementById('enquiriesList'); list.replaceChildren();
+      if (!visible.length) { list.appendChild(emptyState('No enquiries match this filter yet.')); return; }
+      visible.forEach(row => {
+        const card = el('article', 'item-card');
+        const head = el('div', 'item-card-head'); const copy = el('div');
+        copy.append(el('h3', '', row.name), el('p', 'item-meta', `${formatDate(row.created_at)} · ${row.platform} · ${row.goal}`));
+        const mail = el('a', 'item-email', row.email); mail.href = `mailto:${encodeURIComponent(row.email)}?subject=${encodeURIComponent('Re: Store Genies project enquiry')}`; copy.appendChild(mail);
+        head.append(copy, el('span', `status-pill status-${row.status}`, row.status.replace('_', ' '))); card.appendChild(head);
+        const details = el('details'); const summary = el('summary', 'inline-link', 'Read message'); const message = el('div', 'contact-message', row.message);
+        details.append(summary, message); card.appendChild(details);
+        const actions = el('div', 'item-actions');
+        const statusSelect = el('select', 'select');
+        [['new','New'],['in_progress','In progress'],['closed','Closed'],['spam','Spam']].forEach(([value,label]) => { const opt=el('option','',label); opt.value=value; statusSelect.appendChild(opt); });
+        statusSelect.value = row.status;
+        statusSelect.setAttribute('aria-label', `Status for enquiry from ${row.name}`);
+        statusSelect.addEventListener('change', async () => {
+          statusSelect.disabled = true;
+          try { await writeRows('contact_enquiries', 'PATCH', { id: `eq.${row.id}` }, { status: statusSelect.value, updated_at: new Date().toISOString() }); showToast('Enquiry status updated.', 'success'); await loadEnquiries(); }
+          catch (error) { showToast(error.message || 'Could not update enquiry status.', 'error'); statusSelect.disabled = false; }
+        });
+        actions.append(statusSelect); card.appendChild(actions); list.appendChild(card);
+      });
+    }
+  }
+
+  async function signOut() {
+    try { if (session && session.access_token) await adminFetch('/auth/v1/logout', { method: 'POST' }); } catch (_) {}
+    clearSession(); activeView = 'overview'; renderSignIn('', 'You have been signed out.');
+  }
+
+  async function start() {
+    let callbackError = '';
+    const hash = new URLSearchParams(window.location.hash.replace(/^#/, ''));
+    if (hash.has('error_description')) callbackError = hash.get('error_description');
+    if (hash.has('access_token')) {
+      const callbackSession = {
+        access_token: hash.get('access_token'), refresh_token: hash.get('refresh_token') || '',
+        token_type: hash.get('token_type') || 'bearer', expires_at: Math.floor(Date.now() / 1000) + (Number(hash.get('expires_in')) || 3600), user: null
+      };
+      storeSession(callbackSession);
+      history.replaceState(null, '', `${window.location.pathname}${window.location.search}`);
+    }
+    if (window.location.search.includes('error_description=')) {
+      const query = new URLSearchParams(window.location.search); callbackError = query.get('error_description') || callbackError;
+    }
+    if (window.location.hash || callbackError) history.replaceState(null, '', `${window.location.pathname}${window.location.search}`);
+    session = getStoredSession();
+    if (!root) return;
+    if (session && session.access_token) {
+      try { await verifyAdmin(); renderDashboard(); await renderView(activeView); }
+      catch (error) { clearSession(); renderSignIn(callbackError || error.message || 'Please sign in again.'); }
+    } else renderSignIn(callbackError || '', '');
+  }
+
+  start();
+})();
+
+  </script>
+</body>
+</html>
